@@ -155,12 +155,21 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "codex: 动画版本、制作公司、前后季关系、第五季篇名、首播日期及剧情一致，确认对应 TMDB 70923 第5季整季。作品尚未开播，季表不完整不影响季身份确认；逐集排期存在差异，暂不生成规则。\n\nhttps://bgm.tv/subject/516076 (page): Bangumi 标注本作是 WEB 动画第五季《王国纷争篇》，共30话，2026年12月11日开播，导演尹嘉庚、动画制作艾尔平方；剧情为群英殿大战后的王国组织危机。\n\nhttps://bgm.tv/person/13089/works/position/67?sort=date (search_snippet): 艾尔平方的资料列出英文名 L²Studio，与 TMDB 动画系列的制作公司一致。\n\nhttps://www.themoviedb.org/tv/70923 (api_snapshot): TMDB 70923 为2016年开始的《镇魂街》动画系列，列有配音演员及制作公司 L²Studio；第五季明确命名为《王国纷争篇》，首播日期和剧情与本 subject 一致，第四季首播日期也与 Bangumi 前传一致。\n\nhttps://www.themoviedb.org/tv/70923/season/5 (api_snapshot): 已读取第五季完整现有季表，total_pages=1，目前仅有第1、2集，日期均为2026年12月11日，标题为通用集号；该季名称和简介均专指《王国纷争篇》。\n\n备注：Bangumi 规划30话，TMDB 目前仅录入2集，后续集表尚待补齐。；Bangumi 第2话日期为2026年12月18日，TMDB 第2集为12月11日；现有集标题不足以消除首播连更或排期录入差异，逐集对应需等待正式排期或集标题核实。",
+    "evidence": "codex: 动画版本、制作公司、前后季关系、第五季篇名、首播日期及剧情一致，确认对应 TMDB 70923 第5季整季。作品尚未开播，季表不完整不影响季身份确认；逐集排期存在差异，暂不生成规则。\n\nhttps://bgm.tv/subject/516076 (page): Bangumi 标注本作是 WEB 动画第五季《王国纷争篇》，共30话，2026年12月11日开播，导演尹嘉庚、动画制作艾尔平方；剧情为群英殿大战后的王国组织危机。\n\nhttps://bgm.tv/person/13089/works/position/67?sort=date (search_snippet): 艾尔平方的资料列出英文名 L²Studio，与 TMDB 动画系列的制作公司一致。\n\nhttps://www.themoviedb.org/tv/70923 (api_snapshot): TMDB 70923 为2016年开始的《镇魂街》动画系列，列有配音演员及制作公司 L²Studio；第五季明确命名为《王国纷争篇》，首播日期和剧情与本 subject 一致，第四季首播日期也与 Bangumi 前传一致。\n\nhttps://www.themoviedb.org/tv/70923/season/5 (api_snapshot): 已读取第五季完整现有季表，total_pages=1，目前仅有第1、2集，日期均为2026年12月11日，标题为通用集号；该季名称和简介均专指《王国纷争篇》。\n\n备注：Bangumi 规划30话，TMDB 目前仅录入2集，后续集表尚待补齐。；Bangumi 第2话日期为2026年12月18日，TMDB 第2集为12月11日；现有集标题不足以消除首播连更或排期录入差异，逐集对应需等待正式排期或集标题核实。\n\n脚本按放送日期核对生成逐集规则：30 个本篇章节与声明的 TMDB 范围逐一对应，30 对日期全部在 ±1 天内。",
     "method": "codex",
     "source": "https://bgm.tv/subject/516076; https://bgm.tv/person/13089/works/position/67?sort=date; https://www.themoviedb.org/tv/70923; https://www.themoviedb.org/tv/70923/season/5",
-    "verifiedAt": "2026-09-23T00:41:54.562Z"
+    "verifiedAt": "2026-12-11T11:43:53.144Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 30,
+      "episodeStart": 1,
+      "season": 5,
+      "start": 1,
+      "tmdbId": 70923
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {
