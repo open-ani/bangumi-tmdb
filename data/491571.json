@@ -185,12 +185,21 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 原作、主角与剧情、导演、制作方及动画媒介相符；TMDB 目前只有第 1 季，对应这部规划中的作品。季集表尚未录入实际剧集，因此提交整季范围，暂不建立逐集规则。\n\nhttps://bangumi.tv/subject/491571 (search_snippet): Bangumi 条目列为 36 话网络动画，原作天蚕土豆，导演徐铮，动画制作中影年年。\n\nhttps://pages.iqiyi.com/m/zbs/iqiyiijoyyldcydm2026.html?qyc-pr=1 (search_snippet): 爱奇艺片单将《万相之王》列为待播动画，注明导演徐铮、原作天蚕土豆及主角李洛。\n\nhttps://www.themoviedb.org/tv/337989 (api_snapshot): TMDB 电视作品 337989 的剧情涉及李洛、姜青娥与洛岚府；制作公司包括爱奇艺和 CG Year，且仅列第 1 季。\n\nhttps://www.themoviedb.org/tv/337989/season/1 (api_snapshot): TMDB 第 1 季目前仅有一条无播出日期、标题为「TAB」的占位集，无法核实逐集对应。\n\n备注：正式首播日期尚未确定；TMDB 的占位集不能用于验证 Bangumi 的 36 个章节，待实际集表和放送日期公布后再建立逐集对应。",
+    "evidence": "gpt-6-sol: 原作、主角与剧情、导演、制作方及动画媒介相符；TMDB 目前只有第 1 季，对应这部规划中的作品。季集表尚未录入实际剧集，因此提交整季范围，暂不建立逐集规则。\n\nhttps://bangumi.tv/subject/491571 (search_snippet): Bangumi 条目列为 36 话网络动画，原作天蚕土豆，导演徐铮，动画制作中影年年。\n\nhttps://pages.iqiyi.com/m/zbs/iqiyiijoyyldcydm2026.html?qyc-pr=1 (search_snippet): 爱奇艺片单将《万相之王》列为待播动画，注明导演徐铮、原作天蚕土豆及主角李洛。\n\nhttps://www.themoviedb.org/tv/337989 (api_snapshot): TMDB 电视作品 337989 的剧情涉及李洛、姜青娥与洛岚府；制作公司包括爱奇艺和 CG Year，且仅列第 1 季。\n\nhttps://www.themoviedb.org/tv/337989/season/1 (api_snapshot): TMDB 第 1 季目前仅有一条无播出日期、标题为「TAB」的占位集，无法核实逐集对应。\n\n备注：正式首播日期尚未确定；TMDB 的占位集不能用于验证 Bangumi 的 36 个章节，待实际集表和放送日期公布后再建立逐集对应。\n\n脚本按放送日期核对生成逐集规则：36 个本篇章节与声明的 TMDB 范围逐一对应，36 对日期全部在 ±1 天内。",
     "method": "codex",
     "source": "https://bgm.tv/subject/491571; https://bangumi.tv/subject/491571; https://pages.iqiyi.com/m/zbs/iqiyiijoyyldcydm2026.html?qyc-pr=1; https://www.themoviedb.org/tv/337989; https://www.themoviedb.org/tv/337989/season/1",
-    "verifiedAt": "2026-10-14T01:21:52.869Z"
+    "verifiedAt": "2026-12-28T02:18:15.218Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 36,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 337989
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {
