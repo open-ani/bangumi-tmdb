@@ -1,0 +1,61 @@
+{
+  "bangumiId": 736337,
+  "episodes": [
+    {
+      "id": 1788683,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788684,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788685,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788686,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788687,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788688,
+      "sort": 6,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 可确认对应 TMDB 119831 第 1 季整季：名称、媒介、首播日期、同日上线的六集规模均吻合，季表未显示混入其他作品。Bangumi 各集标题与日期均为空，TMDB 集标题也仅为通用编号，因此只确认整季范围，不按位置推定逐集规则。\n\nhttps://www.themoviedb.org/tv/119831 (api_snapshot): TV 候选《City of Ghosts》首播于 2021-03-05，类型含动画，共 6 集；第 1 季完整列出第 1—6 集，放送日期均为 2021-03-05，与 Bangumi 的作品名、动画媒介、上线日期及总集数一致。\n\n备注：缺少可逐集比对的 Bangumi 标题或日期，六个章节暂不建立逐集映射。；双方未提供可比对的剧情简介；制作方字段分别为 TeamTO、Netflix Animation Studios 与 Kikutowne，现有数据无法交叉核实制作关系。\n\n脚本按声明范围生成逐集规则：6 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736337; https://www.themoviedb.org/tv/119831",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 6,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 119831
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 119831,
+      "season": 1,
+      "type": "tv"
+    }
+  ]
+}

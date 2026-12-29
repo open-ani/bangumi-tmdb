@@ -1,0 +1,66 @@
+{
+  "bangumiId": 736311,
+  "episodes": [
+    {
+      "id": 1788585,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788586,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788587,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788588,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788589,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788590,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 1788591,
+      "sort": 7,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 季名、开播日期、7集总量及前后季关系共同支持对应 TMDB 111474 第8季，范围可确认为整季。Bangumi 章节缺少逐集核对信息，因此仅确认季范围，保留逐集映射为空。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): 候选 TV 111474 的原名为 Gabby's Dollhouse，制作方为 DreamWorks Animation Television。第8季共7集，首播日期为2023-08-07，与 Bangumi 的季名、总集数及开播日期一致；第7、9季的首播日期也分别与 Bangumi 前后续条目一致。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): 第8季第1至6集放送日期均为2023-08-07，第7集为2023-11-06。候选提供了全部7集的标题，但 Bangumi 各章均无标题及放送日期，无法逐集核对。\n\n备注：Bangumi 章节仅有 sort 1至7，不能仅按位置生成逐集规则；需补充章节标题或放送日期，尤其核实对应2023-11-06播出的第7集。\n\n脚本按声明范围生成逐集规则：7 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736311; https://www.themoviedb.org/tv/111474",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 7,
+      "episodeStart": 1,
+      "season": 8,
+      "start": 1,
+      "tmdbId": 111474
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 111474,
+      "season": 8,
+      "type": "tv"
+    }
+  ]
+}

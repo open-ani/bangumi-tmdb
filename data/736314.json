@@ -1,0 +1,61 @@
+{
+  "bangumiId": 736314,
+  "episodes": [
+    {
+      "id": 1788604,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788605,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788606,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788607,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788608,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788609,
+      "sort": 6,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 季标识、开播日期、集数及前后季关系共同支持对应 TMDB 111474 第11季整季，候选季表未显示混入其他作品。Bangumi 六个章节均无标题和放送日期，无法逐集核对，因此仅确认整季范围，不按序号推定逐集规则。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): TMDB 111474 第11季共6集，全部于2025-02-17上线，与 Bangumi 的季标识、开播日期和6集总量一致；其第10季、第12季首播日期也分别与 Bangumi 前后续关联条目的2024-08-05、2025-11-17一致。\n\n备注：逐集对应仍需补充 Bangumi 各章节标题或放送日期后核实。；Bangumi 未提供剧情及制作方信息，无法核对这些字段。\n\n脚本按声明范围生成逐集规则：6 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736314; https://www.themoviedb.org/tv/111474",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 6,
+      "episodeStart": 1,
+      "season": 11,
+      "start": 1,
+      "tmdbId": 111474
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 111474,
+      "season": 11,
+      "type": "tv"
+    }
+  ]
+}

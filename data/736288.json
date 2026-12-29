@@ -1,0 +1,46 @@
+{
+  "bangumiId": 736288,
+  "episodes": [
+    {
+      "id": 1788482,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788483,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788484,
+      "sort": 3,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 季度标识、首播日期、集数及前作日期共同支持对应 TMDB 209710 第4季完整范围。Bangumi 各章标题与播出日期均为空，无法逐集交叉核验，因此暂不建立章节规则。\n\nhttps://www.themoviedb.org/tv/209710 (api_snapshot): 候选 CoComelon Lane 的第4季于2025年3月17日首播，共3集，与 Bangumi 的季度标识、首播日期及本篇集数一致；季表第1至3集均标注该日播出。\n\nhttps://www.themoviedb.org/tv/209710 (api_snapshot): 候选第3季首播日期为2024年8月19日，与 Bangumi 前作关系中的第3季日期一致，支持系列及季度归属。\n\n备注：逐集对应尚未确认：需要补充 Bangumi 各章标题或播出日期等可区分信息；TMDB 当前仅提供通用集标题，不能仅凭排列位置建立对应。\n\n脚本按声明范围生成逐集规则：3 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736288; https://www.themoviedb.org/tv/209710",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 3,
+      "episodeStart": 1,
+      "season": 4,
+      "start": 1,
+      "tmdbId": 209710
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 209710,
+      "season": 4,
+      "type": "tv"
+    }
+  ]
+}

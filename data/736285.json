@@ -1,0 +1,56 @@
+{
+  "bangumiId": 736285,
+  "episodes": [
+    {
+      "id": 1788476,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788477,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788478,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788479,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788480,
+      "sort": 5,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 季度名称、首播日期、5集总量及前后季日期相互吻合，可确认subject覆盖候选第2季整季。逐集信息不足，不按位置推定对应，暂留空逐集规则。\n\nhttps://www.themoviedb.org/tv/209710 (api_snapshot): 候选209710的第2季首播于2024-04-22，共5集，与Bangumi的季度名称、开播日期和集数一致；第1季与第3季首播日期也分别吻合Bangumi前后作的2023-11-17及2024-08-19。\n\nhttps://www.themoviedb.org/tv/209710 (api_snapshot): 候选第2季列出第1至5集，均于2024-04-22播出，标题均为通用集号；Bangumi各集标题及日期为空，无法核实逐集对应。\n\n备注：需补充Bangumi各集的可辨识标题或其他逐集资料，才能确认章节对应关系。；Bangumi简介及制作资料缺失，候选制作公司也为空，无法进行剧情和制作方交叉核验。\n\n脚本按声明范围生成逐集规则：5 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736285; https://www.themoviedb.org/tv/209710",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 5,
+      "episodeStart": 1,
+      "season": 2,
+      "start": 1,
+      "tmdbId": 209710
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 209710,
+      "season": 2,
+      "type": "tv"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "bangumiId": 738791,
+  "episodes": [
+    {
+      "id": 1792795,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1792796,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1792797,
+      "sort": 3,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 308517 第一季整季：年份、官方简介、定格音乐短片媒介、圣诞主题、配音人员及三集范围相符，未混入万圣节系列。Bangumi 的12月5日对应 Disney+ 上线日期。作品与季范围已确认，但 Bangumi 三个章节均无标题和日期，无法逐章核验，因此暂不填写连续规则。\n\nhttps://bgm.tv/subject/738791 (page): Bangumi 将本作标为三集 TV 动画，2025年12月5日开始，播放平台为 Disney+、电视台为 Disney Jr.，简介明确为圣诞主题定格动画音乐短片。\n\nhttps://www.disneyplus.com/en-gu/browse/entity-9bb98007-88b2-4f5d-80ee-3eaecd20924d (page): Disney+ 官方页面列为2025年作品、共一季，简介与 Bangumi 一致；第一季仅列三集，依次为《Jolly Ol' St. Nick》《Twas the Night Before Christmas》《Mickey Mouse Clubhouse Candlelight Celebration》，确认为圣诞音乐短片系列。\n\nhttps://d23.com/come-home-for-the-holidays-with-disney-and-hulu-this-holiday-season/ (search_snippet): Disney 官方 D23 排期将本作圣诞短片列于2025年12月5日上线 Disney+，解释了 Bangumi 日期与 TMDB 首播日期的差异。\n\nhttps://www.themoviedb.org/tv/308517 (api_snapshot): TMDB 308517 为同名2025年电视作品，共一季三集，首播2025年12月2日、末播12月4日；配音人员 Tony Anselmo、Debra Wilson 与 Disney+ 官方名单相符。\n\nhttps://www.themoviedb.org/tv/308517/season/1 (api_snapshot): 已读取第一季完整集表，total_pages=1，共三集，日期依次为2025年12月2日、3日、4日；标题均为通用的 Episode 1—3。\n\nhttps://www.imdb.com/title/tt37232827/episodes/ (search_snippet): IMDb 集表列出与 Disney+ 相同的三集标题，其日期依次为2025年12月2日、3日、4日，与 TMDB 季表一致。\n\n备注：Bangumi 章节1792795、1792796、1792797均缺少标题和放送日期；TMDB 集名也未完善。需补充章节资料后建立逐集对应，当前不按序号位置推定。\n\n脚本按声明范围生成逐集规则：3 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/738791; https://www.disneyplus.com/en-gu/browse/entity-9bb98007-88b2-4f5d-80ee-3eaecd20924d; https://d23.com/come-home-for-the-holidays-with-disney-and-hulu-this-holiday-season/; https://www.themoviedb.org/tv/308517; https://www.themoviedb.org/tv/308517/season/1; https://www.imdb.com/title/tt37232827/episodes/",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 3,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 308517
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 308517,
+      "season": 1,
+      "type": "tv"
+    }
+  ]
+}

@@ -265,12 +265,21 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 作品名称、首播日期、剧情主角、制作公司及官方规划的59集均对应 TMDB 297924；TMDB 仅有的第1季覆盖这部正在播出的作品，因此匹配整季。季表的部分剧情和标题明显冲突，现阶段不能可靠确认逐集对应，暂不建立规则。\n\nhttps://bgm.tv/subject/466756 (page): Bangumi 将《大夏守墓人》列为2026年9月30日开播的 WEB 动画，共59话，制作方为腾讯视频、索以文化，剧情主角为苏白。\n\nhttps://wetv.vip/zh-cn/play/u8v9n7jt737ky4v-%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA (page): WeTV 播出页将《大夏守墓人》列为2026年作品、全59集，简介描述血月后的超凡世界与主角苏白。\n\nhttps://www.hzacga.org.cn/content_49243.html (page): 杭州市动漫游戏协会确认索以科技制作的《大夏守墓人》动画以苏白为主角。\n\nhttps://www.themoviedb.org/tv/297924 (api_snapshot): TMDB 电视剧 297924 的首播日期为2026年9月30日，剧集简介写苏白与血月，制作公司为 Tencent Video 和 Soyep；仅列第1季、共59集。\n\nhttps://www.themoviedb.org/tv/297924/season/1 (api_snapshot): TMDB 第1季集表共59集，播出日期与 Bangumi 已列章节的排期吻合；但季简介及前7集的标题、剧情写苏辰守护龙脉，与官方苏白剧情冲突。\n\n备注：TMDB 第1季简介及前7集标题、剧情写苏辰与龙脉，和官方苏白故事不符；需核对或修正这些集的元数据后再建立逐集规则。；Bangumi 当前仅列出前52集章节，其余7集尚未列出。",
+    "evidence": "gpt-6.1-sol: 作品的首播日期、苏白与血月的剧情、制作公司及59集规划共同确认对应TMDB 297924第1季。该季规划覆盖本subject，提交整季目标。第10至28集通过逐集播出日期核实对应，建立连续规则；前9集存在标题或剧情冲突，暂留空。\n\nhttps://bgm.tv/subject/466756 (page): Bangumi 将本作列为2026年9月30日开播的WEB动画，规划59话，原作为雨落竹冷，动画制作为索以文化，出品方为腾讯视频、索以文化；简介主角为苏白。\n\nhttps://wetv.vip/zh-cn/play/u8v9n7jt737ky4v-%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA (page): WeTV 官方播放页标注2026年、全59集、更新到第28集；第1集简介涉及苏白、顾九歌与神级力量，与本 subject 的人物及世界观一致。\n\nhttps://www.hzacga.org.cn/content_49243.html (page): 杭州市动漫游戏协会的2026年发布资讯确认，本动画由索以科技制作，剧情涉及血月及少年苏白。\n\nhttps://www.themoviedb.org/tv/297924 (api_snapshot): TMDB 297924 首播日期为2026年9月30日，简介为血月后苏白进入超凡世界，制作公司为Tencent Video、Soyep；仅有第1季，共59集，与本作身份及规划范围一致。\n\nhttps://www.themoviedb.org/tv/297924/season/1 (api_snapshot): 已读取第1季完整集表，共59集，total_pages为1。季简介及第1至7集描述苏辰守护龙脉，与官方剧情冲突；第8、9集标题也不对应Bangumi。第10至28集为通用编号标题、无剧情简介，其每集播出日期与Bangumi对应集逐一相同。\n\nhttps://bgm.tv/subject/466756/ep (page): Bangumi 章节页列出第1至52集；第10至28集的播出日期为2026年10月22日至12月24日，与TMDB同号集逐集吻合。第29集起为未来排期。\n\n备注：TMDB季简介及第1至7集的苏辰、龙脉剧情与本作不符；第8、9集标题也与Bangumi不同，需核实或修正后再建立这些集的对应。；第10至28集的TMDB标题仅为通用编号，当前对应依据是已确认的季身份、59集规划及逐集一致的播出日期。；第29集起尚未播出，本次未建立规则；Bangumi目前仅列52个章节，规划59集中的其余7集尚无章节可映射。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/466756; https://wetv.vip/zh-cn/play/u8v9n7jt737ky4v-%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA; https://www.hzacga.org.cn/content_49243.html; https://www.themoviedb.org/tv/297924; https://www.themoviedb.org/tv/297924/season/1",
-    "verifiedAt": "2026-10-17T00:36:36.158Z"
+    "source": "https://bgm.tv/subject/466756; https://wetv.vip/zh-cn/play/u8v9n7jt737ky4v-%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA; https://www.hzacga.org.cn/content_49243.html; https://www.themoviedb.org/tv/297924; https://www.themoviedb.org/tv/297924/season/1; https://bgm.tv/subject/466756/ep",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 28,
+      "episodeStart": 10,
+      "season": 1,
+      "start": 10,
+      "tmdbId": 297924
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {

@@ -1,0 +1,61 @@
+{
+  "bangumiId": 736313,
+  "episodes": [
+    {
+      "id": 1788598,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788599,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788600,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788601,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788602,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788603,
+      "sort": 6,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 季名、开播日期、6集规模及前后季关联一致，可确认对应 TMDB 111474 第10季整季。Bangumi 各章节均缺少标题和放送日期，无法逐集核验，故不生成仅按序号推定的对应规则。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): TMDB 111474《Gabby's Dollhouse》第10季共6集，集号1至6，全部于2024-08-05放送，与 Bangumi 的季名、开播日期和总集数一致。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): 候选第9季于2024-03-25开播，第11季于2025-02-17开播，与 Bangumi 前后续关联条目的季名及日期分别吻合，支持第10季范围的判定。\n\n备注：Bangumi 未提供剧情、制作方及逐集标题、日期；整季归属可确认，但逐集对应仍需补充章节资料后核对。\n\n脚本按声明范围生成逐集规则：6 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736313; https://www.themoviedb.org/tv/111474",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 6,
+      "episodeStart": 1,
+      "season": 10,
+      "start": 1,
+      "tmdbId": 111474
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 111474,
+      "season": 10,
+      "type": "tv"
+    }
+  ]
+}

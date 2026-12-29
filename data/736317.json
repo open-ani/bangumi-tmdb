@@ -1,0 +1,51 @@
+{
+  "bangumiId": 736317,
+  "episodes": [
+    {
+      "id": 1788620,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788621,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788622,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788623,
+      "sort": 4,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 可确认 subject 对应 TMDB 111474 第14季整季：季别、开播日期、4集总量及前作季别与日期相互吻合，候选季表未混入其他作品。Bangumi 各章节缺少标题和放送日期，无法逐集交叉核实，因此仅确认整季范围，不按章节位置生成 rules。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): TMDB 111474 的原名为 Gabby's Dollhouse，第14季共4集，季首播日期及全部4集的放送日期均为2026-09-14，与 Bangumi 的季名、开播日期及本篇总数一致；第13季首播日期2026-03-02也与 Bangumi 前作关联一致。\n\nhttps://www.themoviedb.org/tv/336605 (api_snapshot): TMDB 336605 是 Makers and Bakers Holiday 真人实境衍生节目，2026-12-09首播；虽然同为4集，但版本、类型和日期均不符合本条目。\n\n备注：Bangumi 的4个本篇章节均无标题和放送日期；需补充这些信息后才能确认逐集对应关系。\n\n脚本按声明范围生成逐集规则：4 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736317; https://www.themoviedb.org/tv/111474; https://www.themoviedb.org/tv/336605",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 4,
+      "episodeStart": 1,
+      "season": 14,
+      "start": 1,
+      "tmdbId": 111474
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 111474,
+      "season": 14,
+      "type": "tv"
+    }
+  ]
+}

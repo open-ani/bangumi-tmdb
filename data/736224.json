@@ -1,0 +1,71 @@
+{
+  "bangumiId": 736224,
+  "episodes": [
+    {
+      "id": 1788273,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788274,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788275,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788276,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788277,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788278,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 1788279,
+      "sort": 7,
+      "type": 0
+    },
+    {
+      "id": 1788280,
+      "sort": 8,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 原名、上线日期、动画媒介、制作公司和整季集数相互吻合，可确认对应 TV 249018 第 1 季。Bangumi 各章节缺少标题与放送日期，无法逐集核对，因此仅确认整季范围，逐集映射留空。\n\nhttps://www.themoviedb.org/tv/249018 (api_snapshot): 候选 TV 249018 原名为 Bad Dinosaurs，首播日期为 2024-03-28，类型包含动画，制作公司为 Snafu Pictures、Able & Baker；与 Bangumi 的原名、上线日期及制作信息一致。\n\nhttps://www.themoviedb.org/tv/249018 (api_snapshot): 候选第 1 季共 8 集，第 1—8 集均于 2024-03-28 上线，与 Bangumi 标示的 8 话及同日开始、结束一致，支持 subject 覆盖该完整季。\n\n备注：Bangumi 的 8 个章节均无标题和放送日期；需补充章节资料以核对 TMDB 各集的三段式标题组合，不能仅按章节位置建立连续规则。\n\n脚本按声明范围生成逐集规则：8 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736224; https://www.themoviedb.org/tv/249018",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 8,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 249018
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 249018,
+      "season": 1,
+      "type": "tv"
+    }
+  ]
+}

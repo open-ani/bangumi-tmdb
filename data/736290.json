@@ -1,0 +1,41 @@
+{
+  "bangumiId": 736290,
+  "episodes": [
+    {
+      "id": 1788489,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788490,
+      "sort": 2,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 系列原名、明确季号、开播日期和总集数一致，能够确认 subject 覆盖 TMDB 209710 第6季整季。Bangumi 缺少单集标题和日期，逐集关系暂留空。\n\nhttps://www.themoviedb.org/tv/209710 (api_snapshot): TMDB 209710《CoComelon Lane》第6季首播日期为2025-12-01，共2集；季表中第1、2集均于该日播出，与 Bangumi 标明的第6季、开播日期及2话总量一致。\n\n备注：Bangumi 两话均无标题和单集放送日期，TMDB 标题也仅为通用集号，无法独立核验逐集对应；需补充章节标题或单集日期后建立 rules。；Bangumi 无剧情简介及制作方信息，候选制作公司列表亦为空，这些维度无法交叉核验。\n\n脚本按声明范围生成逐集规则：2 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736290; https://www.themoviedb.org/tv/209710",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 2,
+      "episodeStart": 1,
+      "season": 6,
+      "start": 1,
+      "tmdbId": 209710
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 209710,
+      "season": 6,
+      "type": "tv"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "bangumiId": 736312,
+  "episodes": [
+    {
+      "id": 1788592,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788593,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788594,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788595,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788596,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788597,
+      "sort": 6,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 季度名称、首播日期、6 集规模及前后季度日期相互吻合，可确认 subject 覆盖 TMDB 111474 第 9 季整季。Bangumi 各集标题及日期均为空，无法逐集交叉核对，因此不生成仅按位置推定的对应规则。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): 候选 TV 111474 的原名为 Gabby's Dollhouse，第 9 季共 6 集，季首播日期及全部 6 集的放送日期均为 2024-03-25，与 Bangumi 的季度名称、开始日期和总集数一致。\n\nhttps://www.themoviedb.org/tv/111474 (api_snapshot): 候选第 8 季首播于 2023-08-07，第 10 季首播于 2024-08-05，与 Bangumi 前后续关联条目的季度及日期一致。\n\n备注：Bangumi 缺少全部 6 集的标题和放送日期；需补充逐集资料后才能确认章节对应关系。\n\n脚本按声明范围生成逐集规则：6 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736312; https://www.themoviedb.org/tv/111474",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 6,
+      "episodeStart": 1,
+      "season": 9,
+      "start": 1,
+      "tmdbId": 111474
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 111474,
+      "season": 9,
+      "type": "tv"
+    }
+  ]
+}

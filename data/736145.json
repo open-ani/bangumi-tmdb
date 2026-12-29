@@ -1,0 +1,71 @@
+{
+  "bangumiId": 736145,
+  "episodes": [
+    {
+      "id": 1788026,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1788027,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1788028,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1788029,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1788030,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1788031,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 1788032,
+      "sort": 7,
+      "type": 0
+    },
+    {
+      "id": 1788033,
+      "sort": 8,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 已确认对应 TMDB 305520 第1季整季：年份、上线日期、剧情、动画媒介、制作公司及8集范围一致，可排除其他同名作品。Netflix 与 TMDB 的逐集标题和顺序一致；但输入中的 Bangumi 章节标题、日期全部为空，无法独立核实各章节身份，因此暂不生成仅凭编号推定的逐集规则。\n\nhttps://bgm.tv/subject/736145 (page): Bangumi 标注为2026年12月18日开始的 Netflix WEB 动画，共8话；制作方为 Hanna-Barbera Studios Europe，动画制作为 Boulder Media。\n\nhttps://www.netflix.com/title/81682772 (page): 输入中的 Netflix 链接实际跳转至此页。官方确认这是 George Gendi 创作的2026年英国成人职场动画，讲述伦敦 Ecofood 公司的两位好友，共8集，并标示第1季。\n\nhttps://www.awn.com/news/netflix-drops-living-dream-adult-animated-sitcom-trailer (search_snippet): 制作报道确认本作由 George Gendi 创作、Hanna-Barbera Studios Europe 制作、Boulder Media 承担动画制作，共8集，2026年12月18日全球上线。\n\nhttps://www.themoviedb.org/tv/305520 (api_snapshot): TMDB 305520 的剧情、2026年12月18日首播日期、制作公司和主要演员均与本作吻合；全剧当前仅第1季，共8集。\n\nhttps://www.themoviedb.org/tv/305520/season/1 (api_snapshot): 已读取第1季完整集表，total_pages=1；第1至8集均标注2026年12月18日上线，标题、顺序与 Netflix 官方8集列表逐项一致，未混入其他作品。\n\n备注：Bangumi 第1至8话均缺少标题与放送日期；补齐后可与已核实的 Netflix、TMDB 集表逐项比对并生成 rules。\n\n脚本按声明范围生成逐集规则：8 个本篇章节与声明的 TMDB 范围逐一对应；模型研究已将本条目限定为单一 TMDB 整季，可比对的放送日期不足（0 对），未做日期核验。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/736145; https://www.netflix.com/title/81682772; https://www.awn.com/news/netflix-drops-living-dream-adult-animated-sitcom-trailer; https://www.themoviedb.org/tv/305520; https://www.themoviedb.org/tv/305520/season/1",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 8,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 305520
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 305520,
+      "season": 1,
+      "type": "tv"
+    }
+  ]
+}

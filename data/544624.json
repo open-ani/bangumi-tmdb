@@ -23,12 +23,24 @@
     }
   ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 1678621,
+      "targets": [
+        {
+          "episode": 1,
+          "id": 339014,
+          "season": 0,
+          "type": "tv"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "codex: 名称及第1幕版本、上映日期、电影媒介和剧情均吻合，可确认对应独立电影1591447。Bangumi 的3个本篇章节均标注同日上映，但候选没有电影内部章节资料，因此仅建立作品级映射，逐集关系留空。\n\nhttps://www.themoviedb.org/movie/1591447 (api_snapshot): 候选为独立电影《ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第1幕》，上映日期为2025-12-26，与 Bangumi 的幕次、电影媒介及上映日期一致；简介同样讲述全国大会和大学选拔队比赛之后，各校女生的日常交流及转校念头，剧情吻合。\n\n备注：候选未提供制作人员与制作公司信息，无法独立核对制作方。；3个本篇章节无标题，候选也未提供内部章节划分，无法确认逐章对应。；特别篇《新家元、登場です！》无放送日期，候选中没有可确认的对应条目，保留未映射。",
+    "evidence": "gpt-6.1-sol: 第1幕的上映日期、77分钟片长、剧情、导演和制作方均得到TMDB及制作方资料交叉确认，对应电影1591447。特别篇经官方确认是随第1幕上映的独立迷你动画，可对应同名TV条目第0季第1集。三个本篇章节缺少逐话标题与版本对应依据，仅建立电影作品级映射，连续规则留空。\n\nhttps://www.themoviedb.org/movie/1591447 (api_snapshot): 电影1591447为《ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第1幕》，上映日期2025-12-26，片长77分钟；导演下田正美、编剧木村畅，制作公司包括P.A.WORKS和Actas。剧情涉及全国大会及大学选拔赛后各校女生的日常交流，与输入一致。\n\nhttps://www.bnfw.co.jp/eye/articles/n26487/ (page): 制作方公告确认第1幕于2025-12-26上映、片长77分钟，导演及动画制作方与TMDB一致；明确《新家元、登場です！》是第1幕本篇结束后接续上映的独立迷你动画。\n\nhttps://www.gup-mottolovelove.jp/story-1/ (page): 官方第1幕剧情包含泳池活动、各校交流、转校念头及迷路等情节，与Bangumi简介及TMDB电影剧情吻合。\n\nhttps://www.themoviedb.org/tv/339014 (api_snapshot): TV339014为同名衍生动画，首播日期2026-10-08，导演下田正美；第1季12集，另设特别篇季。\n\nhttps://www.themoviedb.org/tv/339014/season/0 (api_snapshot): 已读取第0季全部2集，total_pages=1；第1集标题《新家元、登場です！》，片长5分钟，日期记为2026-03-06；第2集为其他迷你动画。\n\nhttps://www.gup-mottolovelove.jp/goods/blu-ray-box-20261001/ (page): 官方Blu-ray资料将《新家元、登場です！》列为特典迷你动画第1话，与TMDB第0季第1集的标题及篇章身份吻合。\n\nhttps://www.themoviedb.org/tv/339014/season/1 (api_snapshot): 已读取第1季全部12集，total_pages=1，播出日期为2026-10-08至2026-12-24；未据此将Bangumi三个无标题本篇章节按位置映射到TV集数。\n\n备注：Bangumi三个本篇章节均无标题且日期相同，尚不能确认它们与2026年TV版具体集数的逐集关系。；特别篇的TMDB日期2026-03-06与官方确认的2025-12-26随片上映时间不一致；标题、特典编号和作品归属一致，身份可确认，但该日期差异的原因尚未查明。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/544624; https://www.themoviedb.org/movie/1591447",
-    "verifiedAt": "2026-09-18T11:24:20.473Z"
+    "source": "https://bgm.tv/subject/544624; https://www.themoviedb.org/movie/1591447; https://www.bnfw.co.jp/eye/articles/n26487/; https://www.gup-mottolovelove.jp/story-1/; https://www.themoviedb.org/tv/339014; https://www.themoviedb.org/tv/339014/season/0; https://www.gup-mottolovelove.jp/goods/blu-ray-box-20261001/; https://www.themoviedb.org/tv/339014/season/1",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
   },
   "rules": [],
   "schemaVersion": 1,
@@ -36,6 +48,12 @@
     {
       "id": 1591447,
       "type": "movie"
+    },
+    {
+      "episode": 1,
+      "id": 339014,
+      "season": 0,
+      "type": "tv"
     }
   ]
 }

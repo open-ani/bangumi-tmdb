@@ -23,12 +23,24 @@
     }
   ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 1678620,
+      "targets": [
+        {
+          "episode": 2,
+          "id": 339014,
+          "season": 0,
+          "type": "tv"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "codex: 幕次、上映日期、媒介与具体剧情相互吻合，可确认 subject 对应候选电影第3幕。候选仅提供整部电影资料，因此只建立作品级映射，逐集关系留空。\n\nhttps://www.themoviedb.org/movie/1646064 (api_snapshot): 候选为电影《ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第3幕》，上映日期为2026-03-06，与 Bangumi 的幕次、电影媒介及上映日期一致；简介中关系不和却合拍的同伴、失去最爱食物而失去冷静的学生会长、意外组合诞生等情节也一致。\n\n备注：候选未提供制作人员及内部章节表，无法独立核对制作方或确认 Bangumi 本篇 sort 7至9 的逐章对应。；特别篇《新戦車、発見です！》没有放送日期，候选也未说明是否收录，暂不映射。",
+    "evidence": "gpt-6.1-sol: 第3幕的幕次、剧场媒介、上映日期、具体剧情及制作人员均吻合，确认本篇对应TMDB电影1646064。官方另确认《新戦車、発見です！》为本篇结束后上映的独立短片，其标题和上映日期与TMDB 339014第0季第2集一致，因此补充该特别篇映射。\n\nhttps://www.themoviedb.org/movie/1646064 (api_snapshot): TMDB 电影1646064为《ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第3幕》，上映日期2026-03-06，片长72分钟。导演下田正美、编剧木村暢，制作公司包括P.A.WORKS和Actas；简介中的失去最爱食物的学生会长、意外组合等情节与输入一致。\n\nhttps://gup-mottolovelove.jp/post-1147/ (search_snippet): 官方公告确认第3幕于2026年3月6日开始剧场上映，并分别列出四幕的上映日期，确认其为四幕中的第三部。\n\nhttps://www.gup-mottolovelove.jp/staff-1/ (page): 官方制作人员页列出漫画原作弐尉マルコ、导演下田正美、系列构成及编剧木村暢、角色设计杉本功、动画制作P.A.WORKS×アクタス，与输入及电影条目一致。\n\nhttps://gup-mottolovelove.jp/202602-article-mini/ (search_snippet): 官方公告确认原创迷你动画《新戦車、発見です！》在第3幕本篇结束后接续上映，属于独立附加短片。\n\nhttps://www.themoviedb.org/tv/339014 (api_snapshot): TMDB 339014为同一漫画改编动画的电视条目，首播日期2026-10-08，导演下田正美；列有第0季特别篇及第1季12集。\n\nhttps://www.themoviedb.org/tv/339014/season/0 (api_snapshot): 第0季集表共2集且仅1页；第2集标题为《新戦車、発見です！》，日期2026-03-06、片长5分钟，与官方确认的第3幕附加短片标题及上映日期一致。\n\nhttps://www.themoviedb.org/tv/339014/season/1 (api_snapshot): 第1季集表共12集且仅1页，其中第7至9集日期为2026-11-19、11-26及12-03，属于后续电视播出记录；本次不据相同集号直接建立本篇逐集规则。\n\n备注：Bangumi本篇sort 7至9均无标题；电影详情未提供内部章节表，现有证据不足以逐章核实与电视版的完整对应，故本篇仅建立电影作品级映射，逐集规则留空。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/544627; https://www.themoviedb.org/movie/1646064",
-    "verifiedAt": "2026-09-18T11:24:20.473Z"
+    "source": "https://bgm.tv/subject/544627; https://www.themoviedb.org/movie/1646064; https://gup-mottolovelove.jp/post-1147/; https://www.gup-mottolovelove.jp/staff-1/; https://gup-mottolovelove.jp/202602-article-mini/; https://www.themoviedb.org/tv/339014; https://www.themoviedb.org/tv/339014/season/0; https://www.themoviedb.org/tv/339014/season/1",
+    "verifiedAt": "2026-12-29T05:14:13.649Z"
   },
   "rules": [],
   "schemaVersion": 1,
@@ -36,6 +48,12 @@
     {
       "id": 1646064,
       "type": "movie"
+    },
+    {
+      "episode": 2,
+      "id": 339014,
+      "season": 0,
+      "type": "tv"
     }
   ]
 }
