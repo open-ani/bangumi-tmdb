@@ -65,17 +65,17 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 官网与 TMDB 在续作身份、2026年10月4日首播日期、剧情及制作人员上吻合；TMDB 第2季对应本 Bangumi subject。官网全系列第26话《デジャブ》与 Bangumi sort 26、TMDB 第2季第1集的标题一致，首播日期也相同，因此仅建立这一话的逐集规则。第2季尚未开播，按已确认的整季身份提交整季目标。\n\nhttps://www.themoviedb.org/tv/207347 (api_snapshot): TMDB 搜索日文原名与英文别名均找到电视动画《アオのハコ》207347；其剧情涉及猪股大喜与鹿野千夏。\n\nhttps://www.themoviedb.org/tv/207347 (api_snapshot): TMDB 作品详情列出第1季于2024年10月3日首播、第2季于2026年10月4日首播；原作为三浦糀，导演为酒向大輔，制作公司包含 ELECTRIC CIRCUS。\n\nhttps://www.themoviedb.org/tv/207347/season/2 (api_snapshot): 已读取 TMDB 第2季完整现有集表（共1页）：目前仅有第1集《デジャブ》，日期为2026年10月4日。\n\nhttps://aonohako-anime.com/ (search_snippet): 动画官网明确标为 Season2，宣布2026年10月4日起每周日于 TBS 播出，并列出酒向大輔及 ELECTRIC CIRCUS。\n\nhttps://aonohako-anime.com/episodes/ep26.html (page): 动画官网将《デジャブ》标为全系列第26话；剧情及该话制作人员与 TMDB 第2季第1集及输入资料吻合。\n\n备注：TMDB 第2季目前只收录第1集；Bangumi 预排的 sort 27—37 尚无可逐集核对的 TMDB 集表，不建立规则。；官方已访问资料未确认第2季最终集数；Bangumi 的12条预排章节不能据此视为最终集数。",
+    "evidence": "gpt-6.1-sol: 已确认本 subject 是2026年播出的电视动画第二季。TMDB 当前将其并入207347第1季第26—37集；12话的标题、日期和总量逐集吻合，因此改用已核实的部分季范围，替换旧的第2季映射。\n\nhttps://www.themoviedb.org/tv/207347 (api_snapshot): 使用日文原名「アオのハコ」及英文别名「Blue Box」搜索，均找到 TMDB 207347；剧情中的猪股大喜、鹿野千夏及运动社团背景与输入一致。\n\nhttps://www.themoviedb.org/tv/207347 (api_snapshot): 作品详情列出 ELECTRIC CIRCUS、TMS、TBS 等制作公司，别名包含「アオのハコ Season2」。当前仅列第1季，共37集，最后播出日期为2026年12月27日；读取第2季接口返回404，旧映射已不适用。\n\nhttps://www.themoviedb.org/tv/207347/season/1 (api_snapshot): 已读取第1季完整集表，共1页37集。其中第26—37集与 Bangumi sort 26—37 的12话逐集标题及播出日期全部一致，日期覆盖2026年10月4日至12月27日，也包含10月25日至11月8日的停播间隔。第28话标题仅存在数字全角与半角差异。\n\nhttps://aonohako-anime.com/ (page): 官网明确区分2024—2025年播出的前作与2026年10月4日开播的 TV 动画 Season2；第二季导演酒向大輔、系列构成柿原優子、动画制作エレクトリックサーカス，以及大喜与千夏的剧情均与输入吻合。\n\nhttps://aonohako-anime.com/episodes/ep26.html (page): 官网将「デジャブ」标为全系列第26话，其约会剧情及酒向大輔、柿原優子等制作人员与输入和 TMDB 第1季第26集吻合。\n\n备注：输入中的前作460306仍声明占用207347第1季整季，与当前季表合并后的范围重叠；需另行复核并收窄前作目标范围。本提案仅覆盖第26—37集。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/548156; https://www.themoviedb.org/tv/207347; https://www.themoviedb.org/tv/207347/season/2; https://aonohako-anime.com/; https://aonohako-anime.com/episodes/ep26.html",
-    "verifiedAt": "2026-10-03T01:19:55.852Z"
+    "source": "https://bgm.tv/subject/548156; https://www.themoviedb.org/tv/207347; https://www.themoviedb.org/tv/207347/season/1; https://aonohako-anime.com/; https://aonohako-anime.com/episodes/ep26.html",
+    "verifiedAt": "2026-12-30T04:46:57.680Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 26,
-      "episodeStart": 1,
-      "season": 2,
+      "end": 37,
+      "episodeStart": 26,
+      "season": 1,
       "start": 26,
       "tmdbId": 207347
     }
@@ -83,8 +83,10 @@
   "schemaVersion": 1,
   "targets": [
     {
+      "episode": 26,
+      "episodeEnd": 37,
       "id": 207347,
-      "season": 2,
+      "season": 1,
       "type": "tv"
     }
   ]

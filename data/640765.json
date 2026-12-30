@@ -3,35 +3,35 @@
   "episodes": [
     {
       "id": 1678193,
-      "sort": 1,
+      "sort": 13,
       "type": 0
     },
     {
       "id": 1678194,
-      "sort": 2,
+      "sort": 14,
       "type": 0
     },
     {
       "id": 1678195,
-      "sort": 3,
+      "sort": 15,
       "type": 0
     }
   ],
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "脚本按放送日期识别作品：以「カードファイト!! ヴァンガード Divinez 運命星戦編」「卡片战斗先导者 Divinez 命运星战篇」搜索得到 1 个 TV、0 个电影候选；tv/106301「カードファイト!! ヴァンガード」第 9 季第 13–15 集与 3 个本篇章节逐一对应，3 对日期全部在 ±1 天内；其他候选没有吻合的集序列。",
-    "method": "deterministic",
-    "source": "https://bgm.tv/subject/640765; https://www.themoviedb.org/tv/106301",
-    "verifiedAt": "2026-11-10T04:14:34.695Z"
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 106301 第9季第13—15集。电视版本、剧情、制作人员、总话数和三话首播日期一致；第9季前12集属于前篇，因此不能映射整季。旧映射的目标范围正确，但规则错误地使用 start=1、end=3，应按 Bangumi 实际 sort 改为13—15。\n\nhttps://www.themoviedb.org/tv/106301 (api_snapshot): 以日文完整标题搜索得到 TV 106301；详情将「運命星戦編」列为别名，属于2021年开始的 D 系列，制作公司与本 subject 一致。\n\nhttps://www.themoviedb.org/tv/106301/season/9 (api_snapshot): 第9季名为「Divinez 幻真星戦編」，季表共15集、仅1页。第1—12集在2026年1—4月播出；第13、14、15集分别为2026-11-07、11-14、11-21，与本 subject 三话逐一同日。集名仅为通用编号。\n\nhttps://bgm.tv/subject/640765/ep (page): Bangumi 本篇章节的实际 sort 为13、14、15，首播日期依次为2026-11-07、11-14、11-21，标题均为空。\n\nhttps://www.bs4.jp/vdg-divinez/ (page): BS日テレ确认本篇为2026年11月7日、14日、21日播出的全3话；剧情为阿基那等人在胡桃愿望形成的幻世界展开最终决战。导演山田卓、人物原案CLAMP及三家动画制作公司均与输入一致。\n\nhttps://clamp-net.com/archives/60689 (page): CLAMP 官方公告区分版本：2026年10月2日剧场先行版为三话合并特别编辑，11月电视版逐话播出、共3话；本 subject 应对应电视集表。\n\n备注：双方缺少可比较的正式集标题；逐集对应依据为三话日期完全一致、章节编号及总话数一致。；输入 ownership 中 Bangumi 591584 占用第9季整季，与本次第13—15集范围重叠；该旧映射需要另行复核并收窄。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/640765; https://www.themoviedb.org/tv/106301; https://www.themoviedb.org/tv/106301/season/9; https://bgm.tv/subject/640765/ep; https://www.bs4.jp/vdg-divinez/; https://clamp-net.com/archives/60689",
+    "verifiedAt": "2026-12-30T04:46:57.680Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 3,
+      "end": 15,
       "episodeStart": 13,
       "season": 9,
-      "start": 1,
+      "start": 13,
       "tmdbId": 106301
     }
   ],

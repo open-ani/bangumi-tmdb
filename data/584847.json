@@ -57,28 +57,35 @@
       "type": 0
     },
     {
-      "id": 1746131,
-      "sort": 25,
-      "type": 0
-    },
-    {
       "id": 1746132,
       "sort": 13.5,
       "type": 1
     }
   ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 1746132,
+      "targets": [
+        {
+          "episode": 15,
+          "id": 261343,
+          "season": 0,
+          "type": "tv"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "脚本按放送日期识别作品：以「千歳くんはラムネ瓶のなか 第2クール」「弹珠汽水瓶里的千岁同学 第2部分」「千岁同学在波子汽水瓶内 第2部分」「Chitose-kun wa Ramune Bin no Naka Part 2」「Chitose Is in the Ramune Bottle Part 2」「千歳くんはラムネ瓶のなか」搜索得到 1 个 TV、0 个电影候选；tv/261343「千歳くんはラムネ瓶のなか」第 1 季第 14–25 集与 12 个本篇章节逐一对应，12 对日期全部在 ±1 天内；其他候选没有吻合的集序列。",
-    "method": "deterministic",
-    "source": "https://bgm.tv/subject/584847; https://www.themoviedb.org/tv/261343",
-    "verifiedAt": "2026-10-16T00:38:26.041Z"
+    "evidence": "gpt-6.1-sol: 已确认这是同一电视动画的分割放送后半部分，对应TMDB 261343第1季第14—24集；11集的日期、标题及剧情相符。特别总集篇单独对应第0季第15集。旧映射误延伸到缺乏内容与日期的第25集，应收窄至第24集，并补入总集篇特例。\n\nhttps://www.themoviedb.org/tv/261343 (api_snapshot): 日文原名及英文别名搜索均返回 TV 261343。详情确认其为2025年开始、feel.制作、徳野雄士执导的电视动画，人物、剧情及配音阵容与本 subject 所属系列一致；TMDB 将两部分合并在第1季。\n\nhttps://chiramune.com/onair/index.html (page): 官方放送页确认本作采用分割两季度形式，第2部分于2026年10月13日开始，前一周播出回顾既有剧情的第13.5话。\n\nhttps://chiramune.com/staffcast/index.html (page): 官方制作名单确认原作裕夢、导演徳野雄士、系列构成荒川稔久、人物设计木野下澄江及动画制作feel.，与输入及TMDB作品身份一致。\n\nhttps://bgm.tv/subject/584847/ep (page): Bangumi章节表为本篇第14—24话共11集，首播日期从2026年10月13日至12月22日逐周递增；另有2026年10月6日播出的SP13.5特别总集篇。\n\nhttps://www.themoviedb.org/tv/261343/season/1 (api_snapshot): 第1季集表共25条、仅1页。第14—24集与Bangumi的11集逐一核对，播出日期全部一致，标题一致或仅有「放学後／放課後」字形差异。第25集只有占位标题，日期、时长及简介均为空，不属于已核实范围。\n\nhttps://chiramune.com/story/14.html (page): 官方第14话标题及朔与明日风赴东京的剧情，与TMDB第1季第14集一致。\n\nhttps://chiramune.com/story/24.html (page): 官方第24话标题为「太陽の笑顔」，篮球练习赛剧情与TMDB第1季第24集一致。\n\nhttps://www.themoviedb.org/tv/261343/season/0 (api_snapshot): 第0季集表共27条、仅1页。其中第15集为「特別総集編」，播出日期2026年10月6日，时长24分钟，与Bangumi SP13.5一致；其他条目多为独立的短篇追加故事。\n\nhttps://chiramune.com/story/13-5.html (page): 官方第13.5话确认为「特別総集編」，由朔的旁白回顾健太、悠月与明日风的既有故事，简介与TMDB第0季第15集一致。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/584847; https://www.themoviedb.org/tv/261343; https://chiramune.com/onair/index.html; https://chiramune.com/staffcast/index.html; https://bgm.tv/subject/584847/ep; https://www.themoviedb.org/tv/261343/season/1; https://chiramune.com/story/14.html; https://chiramune.com/story/24.html; https://www.themoviedb.org/tv/261343/season/0; https://chiramune.com/story/13-5.html",
+    "verifiedAt": "2026-12-30T04:46:57.680Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 25,
+      "end": 24,
       "episodeStart": 14,
       "season": 1,
       "start": 14,
@@ -89,9 +96,15 @@
   "targets": [
     {
       "episode": 14,
-      "episodeEnd": 25,
+      "episodeEnd": 24,
       "id": 261343,
       "season": 1,
+      "type": "tv"
+    },
+    {
+      "episode": 15,
+      "id": 261343,
+      "season": 0,
       "type": "tv"
     }
   ]

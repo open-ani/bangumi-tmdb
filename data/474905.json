@@ -1,4 +1,5 @@
 {
+  "anidbId": 18633,
   "bangumiId": 474905,
   "episodes": [
     {
@@ -25,45 +26,20 @@
       "id": 1345991,
       "sort": 5,
       "type": 0
-    },
-    {
-      "id": 1590769,
-      "sort": 6,
-      "type": 0
-    },
-    {
-      "id": 1590770,
-      "sort": 7,
-      "type": 0
-    },
-    {
-      "id": 1590771,
-      "sort": 8,
-      "type": 0
-    },
-    {
-      "id": 1590772,
-      "sort": 9,
-      "type": 0
-    },
-    {
-      "id": 1590773,
-      "sort": 10,
-      "type": 0
     }
   ],
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-5.6-luna: TMDB 9537 的第3季明确命名为《あたしンちNEXT》，首播日为2024-06-05，实际季表完整包含与 Bangumi 相同的10集：标题、日期、剧情和约10分钟片长均对应。它只映射第3季，不混入2002年旧版或2015年《新あたしンち》。另有独立条目255083，但其季表对第6–10集存在S1/S2重复，故不选用。\n\nhttps://www.themoviedb.org/tv/9537 (api_snapshot): TMDB详情显示9537包含旧版、新版及第3季《あたしンちNEXT》；第3季日期为2024-06-05、共10集，并列出Shin-Ei Animation等制作信息。\n\nhttps://www.themoviedb.org/tv/9537/season/3 (api_snapshot): TMDB第3季实际返回10集，标题、日期和剧情从第1集“ユズピのシャーペン”至第10集“岩木くんと映画に行きたい”均与 Bangumi 集表对应。\n\nhttps://www.video.unext.jp/title/SID0104458/c_txt%3Db?adid=XXX&cid=D33365&rid=SID0104458 (page): U-NEXT列出《あたしンちNEXT》第1–10话及对应剧情，并列出总导演やすみ哲夫、导演のなかかずみ、原作けらえいこ、动画制作シンエイ動画。\n\nhttps://shin-ei-animation.jp/2024/08/news_240801/ (page): シンエイ動画官方资料确认《あたしンちNEXT》为2024年新系列，并给出第3–5话的标题与2024年配信日期。\n\nhttps://prtimes.jp/main/html/rd/p/000000529.000064643.html (page): ABEMA资料区分了2002–2009年的第1期、2015–2016年的第2期与2024年开始配信的新作《あたしンちNEXT》。\n\n脚本按放送日期核对生成逐集规则：10 个本篇章节与声明的 TMDB 范围逐一对应，10 对日期全部在 ±1 天内。",
+    "evidence": "gpt-6.1-sol: 确认对应TMDB 9537第3季第1至5集：版本、制作公司、五话内容、标题及日期均吻合。旧映射误将后续第6至10话纳入；本subject仅覆盖2024年的五话，因此收窄为已核实的闭区间。\n\nhttps://prtimes.jp/main/html/rd/p/000000133.000033617.html (page): 官方配信公告确认这是2024年新作网络动画，由原作者选出五篇未动画化故事制作；第1至5话的标题及2024年6月至10月每月5日的配信日期，均与输入章节一致。\n\nhttps://shin-ei-animation.jp/2024/08/news_240801/ (page): シンエイ動画官方公告确认2024年新系列《あたしンちNEXT》，并列出第3至5话的标题及8月5日、9月5日、10月5日配信日期，与输入一致。\n\nhttps://www.themoviedb.org/tv/9537 (api_snapshot): TMDB 9537 将2002年旧版、2015年新版及2024年NEXT分别编为第1、2、3季；第3季明确名为《あたしンちNEXT》，首播日2024-06-05，制作公司包含シンエイ動画。\n\nhttps://www.themoviedb.org/tv/9537/season/3 (api_snapshot): 第3季实际集表共10集，只有一页。第1至5集的日文标题和配信日期与Bangumi五话逐一完全相同，每集约10分钟，剧情分别对应自动铅笔、制作汉堡排、慢跑、困倦驾驶及学生证照片。第6至10集日期为2025-11-20至2026-03-20，不属于本subject。\n\nhttps://www.themoviedb.org/tv/255083 (api_snapshot): 另有独立条目255083，其首播日期、原作者けらえいこ、导演のなかかずみ及制作公司均对应NEXT，说明存在重复编目；本次采用已逐集核实的9537第3季范围。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/474905; https://www.themoviedb.org/tv/9537; https://www.themoviedb.org/tv/9537/season/3; https://www.video.unext.jp/title/SID0104458/c_txt%3Db?adid=XXX&cid=D33365&rid=SID0104458; https://shin-ei-animation.jp/2024/08/news_240801/; https://prtimes.jp/main/html/rd/p/000000529.000064643.html",
-    "verifiedAt": "2026-09-17T00:37:35.487Z"
+    "source": "https://bgm.tv/subject/474905; https://prtimes.jp/main/html/rd/p/000000133.000033617.html; https://shin-ei-animation.jp/2024/08/news_240801/; https://www.themoviedb.org/tv/9537; https://www.themoviedb.org/tv/9537/season/3; https://www.themoviedb.org/tv/255083",
+    "verifiedAt": "2026-12-30T04:46:57.680Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 10,
+      "end": 5,
       "episodeStart": 1,
       "season": 3,
       "start": 1,
@@ -73,6 +49,8 @@
   "schemaVersion": 1,
   "targets": [
     {
+      "episode": 1,
+      "episodeEnd": 5,
       "id": 9537,
       "season": 3,
       "type": "tv"

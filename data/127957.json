@@ -1,20 +1,173 @@
 {
   "bangumiId": 127957,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 498828,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 498829,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 498830,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 498831,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 498832,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 498833,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 498834,
+      "sort": 7,
+      "type": 0
+    },
+    {
+      "id": 498835,
+      "sort": 8,
+      "type": 0
+    },
+    {
+      "id": 498836,
+      "sort": 9,
+      "type": 0
+    },
+    {
+      "id": 498837,
+      "sort": 10,
+      "type": 0
+    },
+    {
+      "id": 498838,
+      "sort": 11,
+      "type": 0
+    },
+    {
+      "id": 498839,
+      "sort": 12,
+      "type": 0
+    },
+    {
+      "id": 498840,
+      "sort": 13,
+      "type": 0
+    },
+    {
+      "id": 498841,
+      "sort": 14,
+      "type": 0
+    },
+    {
+      "id": 498842,
+      "sort": 15,
+      "type": 0
+    },
+    {
+      "id": 498843,
+      "sort": 16,
+      "type": 0
+    },
+    {
+      "id": 498844,
+      "sort": 17,
+      "type": 0
+    },
+    {
+      "id": 498845,
+      "sort": 18,
+      "type": 0
+    },
+    {
+      "id": 498846,
+      "sort": 19,
+      "type": 0
+    },
+    {
+      "id": 498847,
+      "sort": 20,
+      "type": 0
+    },
+    {
+      "id": 498848,
+      "sort": 21,
+      "type": 0
+    },
+    {
+      "id": 498849,
+      "sort": 22,
+      "type": 0
+    },
+    {
+      "id": 498850,
+      "sort": 23,
+      "type": 0
+    },
+    {
+      "id": 498851,
+      "sort": 24,
+      "type": 0
+    },
+    {
+      "id": 498852,
+      "sort": 25,
+      "type": 0
+    }
+  ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 498852,
+      "targets": []
+    }
+  ],
   "provenance": {
-    "evidence": "Imported existing BangumiExtLinker correspondence.",
-    "method": "seed",
-    "source": "https://github.com/Rhilip/BangumiExtLinker/blob/8f853e6bf9d6cb382448091ce3afaf2d9cdb0a3f/data/anime_map.json",
-    "verifiedAt": null
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 4625 的第1、2季完整24集。年份、电视动画媒介、剧情承接关系、制作公司、主创及播出起止日期一致，且24话标题与首播日期逐集吻合。旧映射仅包含第1季，遗漏第2季；Bangumi 空白第25话排除映射。\n\nhttps://www.themoviedb.org/tv/4625 (api_snapshot): 按英文原名搜索找到 TMDB 4625（1997），同时返回名称近似的 1977 年作品；年份与简介支持选择前者。\n\nhttps://www.themoviedb.org/tv/4625 (api_snapshot): 作品详情确认为1997年9月13日至1999年1月16日播出的电视动画，共24集，制作公司包括 Warner Bros. Animation，主演为 Kevin Conroy；剧情承接《Batman: The Animated Series》，围绕蝙蝠侠、夜翼、罗宾和蝙蝠女展开。TMDB 将其分为13集及11集两季。\n\nhttps://bgm.tv/subject/127957 (page): Bangumi 标明本作24话、Kids' WB播出、Warner Bros. Animation制作，原案及制片人员包括 Paul Dini、Bruce Timm、Alan Burnett，播出起止日期与1997年版本一致。\n\nhttps://en.wikipedia.org/wiki/The_New_Batman_Adventures (page): 资料确认这是1997年至1999年的24集电视动画，承接1992年版动画并调整角色设计，创作者及制作公司与 Bangumi 资料一致。\n\nhttps://www.themoviedb.org/tv/4625/season/1 (api_snapshot): 第1季完整季表为13集，已逐集核对标题与首播日期，全部对应 Bangumi 第1至13话，日期范围为1997年9月13日至1998年7月11日。\n\nhttps://www.themoviedb.org/tv/4625/season/2 (api_snapshot): 第2季完整季表为11集，已逐集核对标题与首播日期，全部对应 Bangumi 第14至24话，日期范围为1998年9月14日至1999年1月16日。第7集标题的所有格标点与 Bangumi 略异，但日期及作品内容一致。\n\nhttps://bgm.tv/subject/127957/ep (page): 章节页第1至24话均有标题和首播日期，与 TMDB 两季逐集对应；第25话为空白，无标题、时长或播出日期。\n\n备注：Bangumi 第25话没有可识别内容，无法确认其实际所指；目前明确排除，不推测补映。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/127957; https://www.themoviedb.org/tv/4625; https://en.wikipedia.org/wiki/The_New_Batman_Adventures; https://www.themoviedb.org/tv/4625/season/1; https://www.themoviedb.org/tv/4625/season/2; https://bgm.tv/subject/127957/ep",
+    "verifiedAt": "2026-12-30T04:46:57.680Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 13,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 4625
+    },
+    {
+      "bangumiType": 0,
+      "end": 24,
+      "episodeStart": 1,
+      "season": 2,
+      "start": 14,
+      "tmdbId": 4625
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {
       "id": 4625,
       "season": 1,
+      "type": "tv"
+    },
+    {
+      "id": 4625,
+      "season": 2,
       "type": "tv"
     }
   ]
