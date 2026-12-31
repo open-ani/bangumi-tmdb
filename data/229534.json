@@ -125,15 +125,66 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 作品简介、2017 年播出时间及第二季身份相符。TMDB 第二季覆盖本作主体，季表中额外收录合集和 SP，因此以整季确定作品归属；Bangumi 章节缺少标题和日期，暂不建立逐集规则。\n\nhttps://www.themoviedb.org/tv/291333 (api_snapshot): TMDB 电视剧 291333 是《喵有卵用》动态漫，简介与 Bangumi 一致；第二季标注于 2017 年 3 月开播。\n\nhttps://www.themoviedb.org/tv/291333/season/2 (api_snapshot): TMDB 第二季季表有 34 个条目，包含编号正片、合集及 SP；其中未列出“第16话”。\n\nhttps://www.bilibili.com/bangumi/play/ss6021 (page): 哔哩哔哩官方页面确认《喵有卵用 第二季》为 2017 年作品，共 24 话，简介与 Bangumi 一致；播放页另显示 34 个选集。\n\n备注：Bangumi 的 24 个章节未提供标题或放送日期，无法确认各章节对应 TMDB 的具体集号。；TMDB 季表混有合集和 SP，且缺少“第16话”；需取得可核对的官方逐集目录后才能填写规则或特例。",
+    "evidence": "gpt-6.1-sol: 作品、媒介、简介、人员及2017年第二季身份相符，确认对应TMDB 291333第2季。本次仅提交季表中可识别的23个编号正片范围，排除合集与SP，修正旧映射的整季范围。Bangumi章节均无标题和日期，且官方从第0话编号，无法核实其sort与官方话数的关系，因此暂不建立逐集规则。\n\nhttps://www.themoviedb.org/tv/291333 (api_snapshot): TMDB 291333 为中文动态漫画《喵有卵用》，简介与输入一致，配音包含小野败仔、默伶；第二季首播日期为2017年3月29日，与本 subject 的2017年3月版本吻合。\n\nhttps://www.themoviedb.org/tv/291333/season/2 (api_snapshot): 第二季集表共34集、1页。编号正片为第0至15话、第17至23话，对应本次 targets 所列23集；另有7个合集、第二季大合集及3个SP，均未纳入。集表没有名为第16话的条目。\n\nhttps://www.bilibili.com/bangumi/play/ss6021 (page): 哔哩哔哩官方播放页确认第二季为猫蛋蛋视角的动态漫画，已完结、全24话；当前首个视频标为第0话，选集总量为34，并提示部分集数受地区限制。\n\nhttps://bangumi.tv/person/54332/works/position/3 (search_snippet): Bangumi 的小野败仔作品列表将本作列为2017年3月、24话，导演及脚本为小野败仔，与输入的制作人员和版本信息一致。\n\nhttps://www.youtube.com/watch?v=QuDU_WImYdg (search_snippet): 燃也ROYAL发布的视频明确标为《喵有卵用》S02E16《保卫黄河》，发布日期为2017年8月18日，说明不能因当前TMDB集表缺少第16话而认定该话不存在。\n\n备注：这是部分范围匹配：官方标注24话，TMDB目前仅能识别23个编号正片，第16话的TMDB对应条目尚未确定。；不能直接将Bangumi sort 1认定为官方第0话或第1话；需补充Bangumi章节标题、日期或可验证的章节内容后建立rules。；TMDB第21集标题为第17话，不能将其凭位置改认作缺失的第16话。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/229534; https://www.themoviedb.org/tv/291333; https://www.themoviedb.org/tv/291333/season/2; https://www.bilibili.com/bangumi/play/ss6021",
-    "verifiedAt": "2026-10-06T02:26:00.145Z"
+    "source": "https://bgm.tv/subject/229534; https://www.themoviedb.org/tv/291333; https://www.themoviedb.org/tv/291333/season/2; https://www.bilibili.com/bangumi/play/ss6021; https://bangumi.tv/person/54332/works/position/3; https://www.youtube.com/watch?v=QuDU_WImYdg",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
+      "episode": 1,
+      "episodeEnd": 8,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 10,
+      "episodeEnd": 11,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 13,
+      "episodeEnd": 14,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 16,
+      "episodeEnd": 17,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 19,
+      "episodeEnd": 21,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 23,
+      "episodeEnd": 24,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 26,
+      "episodeEnd": 27,
+      "id": 291333,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 30,
+      "episodeEnd": 31,
       "id": 291333,
       "season": 2,
       "type": "tv"

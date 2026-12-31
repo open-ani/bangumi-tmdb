@@ -1,20 +1,36 @@
 {
   "bangumiId": 112963,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 429752,
+      "sort": 1,
+      "type": 0
+    }
+  ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 429752,
+      "targets": [
+        {
+          "id": 725392,
+          "type": "movie"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "Imported existing BangumiExtLinker correspondence.",
-    "method": "seed",
-    "source": "https://github.com/Rhilip/BangumiExtLinker/blob/8f853e6bf9d6cb382448091ce3afaf2d9cdb0a3f/data/anime_map.json",
-    "verifiedAt": null
+    "evidence": "gpt-6.1-sol: 已确认对应 TMDB 电影725392：年份、导演、片长和剧情描述均吻合。Bangumi 唯一章节对应完整短片，无季号。旧 TV 映射及其外部编号均属于另一作品，应替换。\n\nhttps://www.stevensubotnick.com/lake (page): 导演官网确认《Lake》是2013年、片长4分钟的单部动画短片，由 Steven Subotnick 制作、导演、动画及声音设计，内容为冰封湖面上的葬礼；配乐人员也与 Bangumi 资料一致。\n\nhttps://www.themoviedb.org/movie/725392 (api_snapshot): TMDB 电影725392《Lake》上映日期为2013-09-19，片长4分钟，导演为 Steven Subotnick，简介同为冰封湖面上的葬礼，与官网及 Bangumi 的年份、导演、时长和内容一致。\n\nhttps://www.themoviedb.org/tv/79991 (api_snapshot): 旧映射 TV 79991 实为2018年韩国医疗剧《Life／라이프》，共16集；外部编号正是线索中的 IMDb tt8243158 和 TVDB 346620，与本短片无关。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/112963; https://www.stevensubotnick.com/lake; https://www.themoviedb.org/movie/725392; https://www.themoviedb.org/tv/79991",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 79991,
-      "type": "tv"
+      "id": 725392,
+      "type": "movie"
     }
   ]
 }

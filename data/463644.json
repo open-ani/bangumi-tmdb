@@ -1,20 +1,36 @@
 {
   "bangumiId": 463644,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 1266017,
+      "sort": 1,
+      "type": 0
+    }
+  ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 1266017,
+      "targets": [
+        {
+          "id": 1866943,
+          "type": "movie"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "Imported existing BangumiExtLinker correspondence.",
-    "method": "seed",
-    "source": "https://github.com/Rhilip/BangumiExtLinker/blob/8f853e6bf9d6cb382448091ce3afaf2d9cdb0a3f/data/anime_map.json",
-    "verifiedAt": null
+    "evidence": "gpt-6.1-sol: 上映日期、动画电影媒介、剧情、导演、编剧及配音阵容相互吻合，确认对应 TMDB 电影1866943。Bangumi 唯一本篇章节对应整部电影；旧映射指向真人电视剧，应替换。\n\nhttps://bgm.tv/subject/463644 (page): Bangumi 标注为单话剧场版，计划于2027年1月15日上映，导演邱家伟、脚本毛海青；剧情围绕萧楚河化名萧瑟及南诀入侵北离展开。\n\nhttps://www.themoviedb.org/movie/1866943 (api_snapshot): TMDB 电影1866943的上映日期、完整剧情、导演邱家伟、编剧毛海青均与该 subject 一致，并列有谷江山、阿杰等配音演员。\n\nhttps://www.sipac.gov.cn/szgyyq/jsdt/202612/1b0fca0c3ad040469c47937b396abc25.shtml (page): 苏州工业园区管理委员会确认该动画电影定档2027年1月15日，由小宇宙未来事务所等参与开发，导演为邱家伟，配音阵容与 TMDB 一致。\n\nhttps://www.sina.cn/news/detail/5373791519643109.html (page): 动画电影官方微博的新浪页面确认导演邱家伟、总制片人王媛、制片人张宏森、编剧毛海青，与输入制作信息一致。\n\nhttps://www.themoviedb.org/tv/216943 (api_snapshot): 旧映射216943实际为2022年首播、共40集的真人电视剧，导演尹涛，主演李宏毅、刘学义；其 IMDb、TVDB ID 与 seed 相同，属于错误版本。\n\n备注：影片尚未上映，2027年1月15日为已公布的计划上映日期，后续可能调整。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/463644; https://www.themoviedb.org/movie/1866943; https://www.sipac.gov.cn/szgyyq/jsdt/202612/1b0fca0c3ad040469c47937b396abc25.shtml; https://www.sina.cn/news/detail/5373791519643109.html; https://www.themoviedb.org/tv/216943",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 216943,
-      "type": "tv"
+      "id": 1866943,
+      "type": "movie"
     }
   ]
 }

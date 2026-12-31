@@ -135,15 +135,15 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 作品、制作方和连续播出的章节边界相符。TMDB 把 Bangumi 的第五段收在同一电视作品的第 1 季；目前只能核实并映射第 105—110 集，不能将混有前四段内容的整个第 1 季作为目标。\n\nhttps://bgm.tv/subject/712000 (page): Bangumi 将《牧神记 伍》列为 2026 年 10 月 18 日开播的 26 话 WEB 动画，制作方为玄机科技，章节编号为 105—130。\n\nhttps://bgm.tv/subject/641036 (page): 前一条目《牧神记 肆》的章节编号为 79—104，与本条目的起点衔接。\n\nhttps://www.themoviedb.org/tv/236534 (api_snapshot): TMDB 电视作品 236534 是 2024 年首播的《牧神记》，制作方包括哔哩哔哩和玄机科技；目前仅设第 1 季。\n\nhttps://www.themoviedb.org/tv/236534/season/1 (api_snapshot): 已读取 TMDB 第 1 季两页集表。第 104 集排期为 2026 年 10 月 11 日，第 105—110 集逐集编号及日期与 Bangumi 一致；集表目前止于第 110 集。\n\nhttps://bgm.tv/ep/1760796 (page): Bangumi 第 105 集页面标注首播日期为 2026 年 10 月 18 日。\n\nhttps://bgm.tv/ep/1760801 (page): Bangumi 第 110 集页面标注首播日期为 2026 年 11 月 22 日。\n\n备注：Bangumi 第 111—130 集尚未出现在已读取的 TMDB 季表中，待季表补齐并核对排期后再延长映射。；第 105—110 集尚未播出，当前逐集对应依据为相同的编号与预定播出日期；排期可能调整。",
+    "evidence": "gpt-6.1-sol: 作品版本、制作人员、制作方及连续章节边界一致。《牧神记 伍》在TMDB归入236534第1季的部分范围。105—115集标题与日期逐集一致，116—125集编号和明确排期也逐集一致，可将旧映射延长至125集。第1季还包含前四段，不能声明整季。\n\nhttps://bgm.tv/subject/712000 (page): 《牧神记 伍》是2026年10月18日开播的26话WEB动画，章节为105—130；原作为宅猪，总导演沈乐平，动画制作为玄机科技，出品方包括bilibili。\n\nhttps://bgm.tv/subject/641036 (page): 前作《牧神记 肆》覆盖79—104话，与本条目的105话连续衔接。\n\nhttps://www.bilibili.com/bangumi/play/ep4845165 (search_snippet): bilibili播放页将该作列为2024年开始、每周日更新的网络动画；秦牧的身世及延康变法剧情、主要配音阵容与TMDB资料相符。\n\nhttps://www.themoviedb.org/tv/236534 (api_snapshot): TMDB 236534为2024年10月27日首播的《牧神记》，制作公司包括bilibili和玄机科技，总导演为沈乐平；剧情围绕秦牧展开。目前仅列第1季“年番”。\n\nhttps://www.themoviedb.org/tv/236534/season/1 (api_snapshot): 已读取第1季全部3页，共125集。第104集日期为2026年10月11日；105—115集的标题和日期逐集与输入一致，日期覆盖2026年10月18日至12月27日。116—125集虽为占位标题，但各集排期逐一与输入一致，覆盖2027年1月3日至3月7日。季表没有126—130集。\n\nhttps://bgm.tv/ep/1760796 (page): Bangumi第105话《屈山神殿》首播日期为2026年10月18日，与TMDB第1季第105集相符。\n\nhttps://bgm.tv/ep/1760806 (page): Bangumi第115话《率性所行》首播日期为2026年12月27日，与TMDB第1季第115集相符。\n\n备注：第126—130话尚未出现在TMDB当前季表中，暂不映射；待补录后核对逐集日期再延长。；第116—125话尚未播出，目前依据双方一致的编号和预定日期映射；后续排期可能调整。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/712000; https://bgm.tv/subject/641036; https://www.themoviedb.org/tv/236534; https://www.themoviedb.org/tv/236534/season/1; https://bgm.tv/ep/1760796; https://bgm.tv/ep/1760801",
-    "verifiedAt": "2026-10-13T03:10:29.720Z"
+    "source": "https://bgm.tv/subject/712000; https://bgm.tv/subject/641036; https://www.bilibili.com/bangumi/play/ep4845165; https://www.themoviedb.org/tv/236534; https://www.themoviedb.org/tv/236534/season/1; https://bgm.tv/ep/1760796; https://bgm.tv/ep/1760806",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 110,
+      "end": 125,
       "episodeStart": 105,
       "season": 1,
       "start": 105,
@@ -154,7 +154,7 @@
   "targets": [
     {
       "episode": 105,
-      "episodeEnd": 110,
+      "episodeEnd": 125,
       "id": 236534,
       "season": 1,
       "type": "tv"

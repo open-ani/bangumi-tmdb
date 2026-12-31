@@ -1,15 +1,90 @@
 {
   "bangumiId": 19889,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 108578,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 108579,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 108580,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 108581,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 108582,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 108583,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 108584,
+      "sort": 7,
+      "type": 0
+    },
+    {
+      "id": 108585,
+      "sort": 8,
+      "type": 0
+    },
+    {
+      "id": 108586,
+      "sort": 9,
+      "type": 0
+    },
+    {
+      "id": 108587,
+      "sort": 10,
+      "type": 0
+    },
+    {
+      "id": 108588,
+      "sort": 11,
+      "type": 0
+    },
+    {
+      "id": 108589,
+      "sort": 12,
+      "type": 0
+    },
+    {
+      "id": 108590,
+      "sort": 13,
+      "type": 0
+    }
+  ],
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "Imported existing BangumiExtLinker correspondence.",
-    "method": "seed",
-    "source": "https://github.com/Rhilip/BangumiExtLinker/blob/8f853e6bf9d6cb382448091ce3afaf2d9cdb0a3f/data/anime_map.json",
-    "verifiedAt": null
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 456《The Simpsons》第1季整季。年份、剧情、制作背景、13集范围及逐集标题一致，并已核对全部播出日期与顺序。第8集日期差异经独立集表确认属于输入资料错误，不影响对应关系；本篇1—13集依次对应 S01E01—S01E13。\n\nhttps://www.themoviedb.org/tv/456 (api_snapshot): 以英文原名搜索得到 TV 456《The Simpsons》，首播日期为1989-12-17；搜索结果另列1987年《Tracey Ullman Shorts》，与本条目的半小时电视动画版本有别。\n\nhttps://www.themoviedb.org/tv/456 (api_snapshot): 作品详情确认故事围绕春田镇辛普森一家五口展开，制作公司包括 Gracie Films、20th Century Fox Television；第1季首播1989-12-17，共13集，符合输入中的年份、剧情与媒介。\n\nhttps://www.themoviedb.org/tv/456/season/1 (api_snapshot): 第1季集表共13集，total_pages=1。全部集标题与 Bangumi 逐集对应，第1—7、9—13集日期也一致；第8集《The Telltale Head》日期为1990-02-25，与输入的1990-03-18不同。首末集为1989-12-17与1990-05-13。\n\nhttps://www.simpsonsarchive.com/episodeguide/season1.html (page): 第一季档案按播出顺序列出13集，执行制片人为 Matt Groening、James L. Brooks、Sam Simon；全部标题、日期及顺序与 TMDB 第1季一致，包括第8集1990-02-25。资料注明为 Fox 播出，输入 infobox 的 CBS 有误。\n\n备注：输入第8集日期为1990-03-18，TMDB 与独立集表均为1990-02-25；输入播放电视台 CBS 与资料所载 Fox 不符。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/19889; https://www.themoviedb.org/tv/456; https://www.themoviedb.org/tv/456/season/1; https://www.simpsonsarchive.com/episodeguide/season1.html",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 13,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 456
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {

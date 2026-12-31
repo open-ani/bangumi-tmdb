@@ -3,7 +3,7 @@
   "episodes": [
     {
       "id": 856805,
-      "sort": 1,
+      "sort": 2,
       "type": 0
     },
     {
@@ -22,19 +22,32 @@
           "type": "movie"
         }
       ]
+    },
+    {
+      "bangumiEpisodeId": 1096945,
+      "targets": [
+        {
+          "id": 963412,
+          "type": "movie"
+        }
+      ]
     }
   ],
   "provenance": {
-    "evidence": "脚本按上映日期识别电影：以「プリンセス・プリンシパル Crown Handler 第2章」「Princess Principal Crown Handler 第2章」「公主代理人 Crown Handler 第2章」「公主委托人 Crown Handler 第2章」「公主准则 Crown Handler 第2章」「プリンセス・プリンシパル Crown Handler」搜索得到 0 个 TV、5 个电影候选；movie/843267「プリンセス・プリンシパル Crown Handler 第2章」上映日期 2021-09-23 与 Bangumi 放送日期相差不超过 3 天，且是唯一吻合的候选。",
-    "method": "deterministic",
-    "source": "https://bgm.tv/subject/244929; https://www.themoviedb.org/movie/843267",
-    "verifiedAt": "2026-09-18T11:24:20.473Z"
+    "evidence": "gpt-6.1-sol: 已通过上映日期、具体剧情、媒介、制作公司及主创确认本篇对应 movie/843267；附赠OVA的标题、发行日期及主创确认对应独立条目 movie/963412。两个Bangumi章节分别以 overrides 映射，无需季或连续集号规则。\n\nhttps://www.themoviedb.org/movie/843267 (api_snapshot): TMDB movie/843267 为《プリンセス・プリンシパル Crown Handler 第2章》，上映日期为2021-09-23，片长56分钟，导演橘正纪、编剧木村畅、制作公司Actas；剧情涉及凯沃莱特炸弹失窃及理查德王子遇袭，与输入一致。\n\nhttps://pripri-anime.jp/news/?p=1983%2F (search_snippet): 官方上映公告确认这是2021-09-23上映的剧场动画第2章，剧情、导演橘正纪、编剧木村畅及动画制作Actas均与TMDB吻合。\n\nhttps://pripri-anime.jp/product/bd/02/ (search_snippet): 官方第2章蓝光商品页确认2022-03-29发售、本篇56分钟，并单独收录全新OVA《Revealing Reviews》；该短篇导演为橘正纪、编剧为木村畅，五位主要声优与TMDB一致。\n\nhttps://prtimes.jp/main/html/rd/p/000000254.000029654.html (page): 发行方新闻稿确认第2章为TV动画之后的全新剧场续篇，蓝光于2022-03-29发售，附赠约7分钟的新作OVA《Revealing Reviews》，并非电影本篇或总集篇。\n\nhttps://www.themoviedb.org/movie/963412 (api_snapshot): TMDB movie/963412 独立收录第2章附赠短篇《Revealing Reviews》，日期为2022-03-29，片长8分钟，别名明确为第2章OVA；导演、编剧、Actas及五位主要声优与官方资料一致。\n\n备注：附赠OVA的时长在发行方资料中为约7分钟，TMDB记为8分钟；日期、版本和主创一致，不影响身份确认。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/244929; https://www.themoviedb.org/movie/843267; https://pripri-anime.jp/news/?p=1983%2F; https://pripri-anime.jp/product/bd/02/; https://prtimes.jp/main/html/rd/p/000000254.000029654.html; https://www.themoviedb.org/movie/963412",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
       "id": 843267,
+      "type": "movie"
+    },
+    {
+      "id": 963412,
       "type": "movie"
     }
   ]

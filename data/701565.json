@@ -10,12 +10,21 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 原名、首播日期、TV 媒介及官方剧情和制作资料共同确认，TMDB 337260 的第 1 季对应这部新播出的动画。该季集表尚不完整，因此以整季作为作品范围。Bangumi 现有章节虽与 TMDB 前两集同日播出，但 TMDB 未提供短篇标题，无法确认它对应其中哪一集，暂不建立逐集规则。\n\nhttps://bgm.tv/subject/701565 (page): Bangumi 将《ふんばるず》列为 TV 动画，首播日期为 2026 年 10 月 3 日，导演为のなかかずみ；目前列出章节《イケメンがやってきた》。\n\nhttps://prtimes.jp/main/html/rd/p/000000540.000026206.html (page): 出品方确认这是由玩偶改编的短篇动画，剧情围绕ノッソリー的幻想；导演为のなかかずみ，2026 年 10 月 3 日起在 BS よしもと播出。每次节目包含两话短篇动画及其他栏目。\n\nhttps://www.themoviedb.org/tv/337260 (api_snapshot): 按日文原名及别名 Funbarus 搜索，均得到 TMDB 电视剧 337260，原名《ふんばるず》，首播日期为 2026 年 10 月 3 日。\n\nhttps://www.themoviedb.org/tv/337260 (api_snapshot): TMDB 电视剧 337260 的详情仅列出第 1 季；第 1 季首播日期为 2026 年 10 月 3 日。\n\nhttps://www.themoviedb.org/tv/337260/season/1 (api_snapshot): 已读取 TMDB 第 1 季集表：目前只有第 1、2 集，均标为 2026 年 10 月 3 日播出，标题分别仅为《第1話》《第2話》。\n\n备注：全季最终集数尚未确定。；Bangumi 章节《イケメンがやってきた》对应 TMDB 第 1 集还是第 2 集，现有标题和日期不足以判定；需核对官方短篇播放顺序。",
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 337260 第1季。Bangumi 与官方的媒介、剧情、导演、版权方一致，TMDB 的原名、首播日期及官方账号进一步确认作品身份。该季对应本作，按整季声明范围。官方放送列表明确《イケメンがやってきた》为第1话；结合首期两话结构及 TMDB 两集的首播日期，可建立唯一现有章节到 S01E01 的规则。\n\nhttps://bgm.tv/subject/701565 (page): Bangumi 将本作列为 TV 动画，别名 Funbarus，2026年10月3日在 BSよしもと开播，导演为のなかかずみ，版权方为 Dreams；剧情围绕ノッソリー听到人类谈话后展开的幻想。\n\nhttps://prtimes.com/main/html/rd/p/000000540.000026206.html (page): Dreams 官方公告确认本作为玩偶角色改编的剧情短篇动画，剧情、导演与 Bangumi 一致；动画制作为エムアイ，著作为 Dreams。每次节目包含两话约两分钟的动画及轮换栏目，BSよしもと与 TOKYO MX 分别于2026年10月3日、10月5日开播；官方 X 账号为 funbarus_anime。\n\nhttps://funbarus.com/ (page): 动画官网确认 BSよしもと于2026年10月3日开始每周六播出，TOKYO MX 于10月5日开始每周一播出，解释了两台首期日期相差两天。\n\nhttps://s.mxtv.jp/anime/funbarus/episode.html (search_snippet): TOKYO MX 官方放送列表明确将2026年10月5日的首期标为第1话《イケメンがやってきた》、第2话《クロミツマンVS熊怪獣ブラウニー》，确认 Bangumi 现有章节是首期中的第一话短篇。\n\nhttps://www.themoviedb.org/tv/337260 (api_snapshot): 以日文原名及 Funbarus 搜索均得到 TV 337260。详情原名为《ふんばるず》，首播日期为2026年10月3日，官方 X 字段为 funbarus_anime，与出品方公告一致；状态为 Returning Series，仅列第1季。\n\nhttps://www.themoviedb.org/tv/337260/season/1 (api_snapshot): 已读取第1季完整现有集表，total_pages=1：目前仅第1、2集，标题为《第1話》《第2話》，均于2026年10月3日播出。结合官方首期包含两话及明确的分话编号，可核实 Bangumi 第1话对应 TMDB S01E01。\n\n备注：TMDB 季表仍仅收录首期两话，不能将其视为全季总集数；最终集数尚未确认。；后续章节须在 TMDB 补齐后继续核对短篇编号、标题及播出日期，避免将电视节目期数与短篇话数混用。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/701565; https://prtimes.jp/main/html/rd/p/000000540.000026206.html; https://www.themoviedb.org/tv/337260; https://www.themoviedb.org/tv/337260/season/1",
-    "verifiedAt": "2026-10-20T01:13:32.625Z"
+    "source": "https://bgm.tv/subject/701565; https://prtimes.com/main/html/rd/p/000000540.000026206.html; https://funbarus.com/; https://s.mxtv.jp/anime/funbarus/episode.html; https://www.themoviedb.org/tv/337260; https://www.themoviedb.org/tv/337260/season/1",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 1,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 337260
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {

@@ -135,15 +135,15 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 前作日期、第二季开播日期及前两集排期相互吻合，可确认并映射前两集。TMDB候选第2季目前仅列出2集，无法据此映射Bangumi计划的其余24集。\n\nhttps://www.themoviedb.org/tv/230246 (api_snapshot): 候选《第一序列》首播于2023-07-19，与Bangumi所列前作日期一致；制作方包含bilibili。其第2季始于2026-12-17，现有第1、2集均标注于该日播出，与本条目前两集的排期一致。\n\n备注：Bangumi第3—26集尚无对应的TMDB季表记录；待TMDB补充集数和排期后再核对。",
+    "evidence": "gpt-6.1-sol: 确认对应TMDB 230246第2季整季。前作年份、动画版本、出品方、角色配音、第二季剧情和首播日期相互吻合；本季26集完整覆盖该subject。前3集标题一致，全部26集放送日期逐一相同，未播部分的集数与排期也明确一致，因此可建立1—26集连续对应。\n\nhttps://www.themoviedb.org/tv/230246 (api_snapshot): TMDB 230246 为动画《第一序列》，首播于2023-07-19，与前作一致；出品方包含bilibili、阅文集团，主要角色及配音吻合。别名明确将《第一序列2》《第一序列 第二季》标为第2季，该季简介与本subject一致。\n\nhttps://www.themoviedb.org/tv/230246/season/2 (api_snapshot): 第2季集表共26集，仅1页，首播于2026-12-17。前3集标题依次为《滴水之恩》《齐天大圣》《必须有人牺牲》，与Bangumi一致；全部26集日期逐一吻合：前两集同日首播，此后每周四更新至2027-06-03。\n\nhttps://www.bilibili.com/bangumi/media/md281748493 (page): 官方播出平台标明《第一序列 第二季》于2026年12月17日开播，每周四11:00更新。\n\nhttps://bangumi.tv/subject/461585 (page): Bangumi标明本作为26集WEB动画，2026-12-17开播，总导演于斌，动画制作为不可能的世界、飞鱼映画，出品方为阅文集团、bilibili；剧情承接113号壁垒坍塌后进入109号壁垒的故事。\n\n备注：第4—26集尚无正式标题；未播集依据双方一致的明确排期映射，后续若调整播出计划需复核。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/461585; https://www.themoviedb.org/tv/230246",
-    "verifiedAt": "2026-09-28T00:54:41.324Z"
+    "source": "https://bgm.tv/subject/461585; https://www.themoviedb.org/tv/230246; https://www.themoviedb.org/tv/230246/season/2; https://www.bilibili.com/bangumi/media/md281748493; https://bangumi.tv/subject/461585",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 2,
+      "end": 26,
       "episodeStart": 1,
       "season": 2,
       "start": 1,
@@ -153,8 +153,6 @@
   "schemaVersion": 1,
   "targets": [
     {
-      "episode": 1,
-      "episodeEnd": 2,
       "id": 230246,
       "season": 2,
       "type": "tv"

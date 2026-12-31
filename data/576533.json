@@ -1,13 +1,74 @@
 {
   "bangumiId": 576533,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 1781261,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1781262,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1781263,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1781264,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 1781265,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 1781266,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 1781267,
+      "sort": 7,
+      "type": 0
+    },
+    {
+      "id": 1781268,
+      "sort": 8,
+      "type": 0
+    },
+    {
+      "id": 1781269,
+      "sort": 9,
+      "type": 0
+    },
+    {
+      "id": 1781270,
+      "sort": 10,
+      "type": 0
+    },
+    {
+      "id": 1781271,
+      "sort": 11,
+      "type": 0
+    },
+    {
+      "id": 1781272,
+      "sort": 12,
+      "type": 0
+    }
+  ],
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 作品名称、剧情、制作人员、媒介及预定开播时间相符；TMDB 第 1 季对应这部尚未播出的电视动画。现有集表不足以核实逐集关系，因此仅匹配整季。\n\nhttps://www.themoviedb.org/tv/329098 (api_snapshot): TMDB 电视剧 329098 的日文原名与 Bangumi 条目一致，制作公司为 Teddy，状态为制作中，且仅列出第 1 季。\n\nhttps://www.themoviedb.org/tv/329098/season/1 (api_snapshot): TMDB 第 1 季现仅有无播出日期、无正式标题的第 1 集占位记录。\n\nhttps://mercedes-anime.com/ (page): 动画官网确认作品讲述吸血鬼少女梅赛德斯挑战地下城，并宣布于 2027 年 1 月开播。\n\nhttps://mercedes-anime.com/staffcast/ (page): 官网列出的原作炎頭、导演杉島邦久和动画制作テディー均与 Bangumi 资料一致。\n\n备注：正式集数、逐集标题和播出日期尚未公布，暂不建立逐集规则。",
+    "evidence": "gpt-6.1-sol: 作品全名、制作公司、官方账号、剧情、主要制作人员及官方首播信息共同确认该 subject 对应 TMDB 329098 的第 1 季。该季为本部尚未开播电视动画的首季，没有混入其他作品的迹象，可提交整季映射；现有集表不足以建立逐集规则。\n\nhttps://www.themoviedb.org/tv/329098 (api_snapshot): TMDB 329098 为日本电视动画，日文全名与官网列出的原作标题一致，制作公司为 Teddy，官方社交账号为 mercedes_anime，状态为制作中，仅列出第 1 季。\n\nhttps://www.themoviedb.org/tv/329098/season/1 (api_snapshot): 已读取第 1 季完整集表，total_pages 为 1；目前仅有第 1 集占位记录，无播出日期、正式标题和简介，无法核实逐集对应。\n\nhttps://mercedes-anime.com/ (page): 官网确认本作为电视动画，剧情为现代日本公司职员转生为吸血鬼少女梅赛德斯，并为改变贫困生活而挑战地下城，与 Bangumi 简介一致。\n\nhttps://mercedes-anime.com/staffcast/ (page): 官网列出原作全名及作者炎頭、导演杉島邦久、系列构成熊谷純、人物设定承山菜美、动画制作テディー，与输入资料一致；全名及制作公司亦与 TMDB 对应。\n\nhttps://mercedes-anime.com/onair/ (page): 官网确认于 2027 年 1 月 10 日起在 TBS 系每周日 16:30 播出，与 Bangumi 所列首播日期及电视媒介一致。\n\n备注：TMDB 尚未填写作品及季的首播日期，第 1 季仅有无日期的占位集。；本次访问的官方页面未确认总计 12 集及完整逐集排期，因此暂不映射 Bangumi 第 1—12 话；需待 TMDB 补齐后按播出日期及标题核实。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/576533; https://www.themoviedb.org/tv/329098; https://www.themoviedb.org/tv/329098/season/1; https://mercedes-anime.com/; https://mercedes-anime.com/staffcast/",
-    "verifiedAt": "2026-10-19T00:20:17.871Z"
+    "source": "https://bgm.tv/subject/576533; https://www.themoviedb.org/tv/329098; https://www.themoviedb.org/tv/329098/season/1; https://mercedes-anime.com/; https://mercedes-anime.com/staffcast/; https://mercedes-anime.com/onair/",
+    "verifiedAt": "2026-12-31T03:06:58.011Z"
   },
   "rules": [],
   "schemaVersion": 1,
