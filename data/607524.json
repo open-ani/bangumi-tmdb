@@ -1,0 +1,51 @@
+{
+  "bangumiId": 607524,
+  "episodes": [
+    {
+      "id": 1592372,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 1592373,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 1592374,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 1592375,
+      "sort": 4,
+      "type": 0
+    }
+  ],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 匹配 TMDB 288284 第1季。该条目收录的正是1990年四部学校教育录像动画，年份、用途、制作信息和内容范围一致；实际季表的四个标题与 Bangumi 四章逐项对应，因此整季覆盖并建立1—4集连续规则。\n\nhttps://www.themoviedb.org/tv/288284 (api_snapshot): TMDB 288284 的简介明确指向1990年供小学课堂使用的录像带教育动画，列出相同的四部短片，并注明 Coronet/MTI Film & Video；详情共1季4集，与本 subject 的年份、媒介、制作信息及内容范围一致。\n\nhttps://www.themoviedb.org/tv/288284/season/1 (api_snapshot): 第1季实际集表共4集，total_pages=1：第1集 Don't Hide Abuse、第2集 Smart Kids Play it Safe、第3集 What to Do About Drugs、第4集 Where Do You Go for Help。四个标题逐项对应 Bangumi sort 1—4，未混入其他作品；各集日期均为空。\n\nhttps://bwspotlight.com/2023/09/12/bws-daily-video-spider-man-vs-child-abuse/comment-page-1/ (search_snippet): 资料介绍该系列于1990年以四部学校教育录像带发行，并转引发行方回复：这些作品由 LCA 制作，属于 Spider-man Safety Series，系列确有四部，包括 Where Do You Go for Help。\n\nhttps://www.themoviedb.org/movie/1051708 (api_snapshot): 另有电影条目1051708，仅收录1990年的 Don't Hide Abuse，时长11分钟、导演 Karen Peterson；它只是系列中的一部，不能独自覆盖本 subject 的四部内容。\n\n备注：Bangumi 与 TMDB 季表均缺少逐集发行日期，无法按具体日期交叉验证；对应关系依据四个独立标题及完整四集范围确认。；第4部的现存影像与发行细节仍不充分，TMDB 将其标为失落媒体；标题和系列归属已有资料支持。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/607524; https://www.themoviedb.org/tv/288284; https://www.themoviedb.org/tv/288284/season/1; https://bwspotlight.com/2023/09/12/bws-daily-video-spider-man-vs-child-abuse/comment-page-1/; https://www.themoviedb.org/movie/1051708",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
+  },
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 4,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 288284
+    }
+  ],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 288284,
+      "season": 1,
+      "type": "tv"
+    }
+  ]
+}

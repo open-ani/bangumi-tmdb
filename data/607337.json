@@ -25,19 +25,19 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "codex: 本条目对应 TMDB 296256 第1季第3–6集。新版身份、剧情、制作方及四话首播日期相符；TMDB 将2025年先行集与2026年正式篇章编入同一季，因此作品首播年份差异有明确解释。本 subject 仅覆盖“魔女陷阱”四话，不能映射整季。\n\nhttps://bgm.tv/subject/607337 (search_snippet): Bangumi 将本作标为2026年5月1日开播的4话网络动画，原作为七创社、动画制作为光和社、制作为 bilibili；前传为2025年的《凹凸世界REBORN 先行集》。\n\nhttps://bgm.tv/subject/607337/ep (page): Bangumi 本篇编号为3、4、5、6，首播日期依次为2026年5月1日、8日、15日、22日，均未填写集标题。\n\nhttps://www.bilibili.com/bangumi/play/ep3421553 (page): bilibili 官方播放页确认《凹凸世界·新生》定档5月1日，剧情为停办百年的大赛重启、金为改变登格鲁星命运并寻找姐姐而参赛，与待核对条目一致。\n\nhttps://www.themoviedb.org/tv/296256 (api_snapshot): TMDB 296256 为《凹凸世界·新生》，别名含《凹凸世界·REBORN》和《凹凸世界重制版》，制作公司列有 bilibili，剧情一致；首播日期为2025年3月14日，设有第1季。\n\nhttps://www.themoviedb.org/tv/296256/season/1 (api_snapshot): 第1季集表共10集、仅1页：第1–2集为2025年3月14日的《预选赛（上／下）》；第3–6集为《竞技场》《紫堂家族》《前往寒冰湖》《幕后黑手》，日期分别为2026年5月1日、8日、15日、22日，与 Bangumi 四话逐一一致。\n\n备注：Bangumi 四话均无集标题，无法进行双边标题核对；逐集映射依据四个首播日期、章节编号及篇章集数一致。",
+    "evidence": "gpt-6.1-sol: 应改为TMDB 116753第5季第3—6集。TMDB明确用季名、别名及新版剧情标识该季，四话编号、总量与首播日期全部吻合。旧目标296256已返回404；本篇章只覆盖该季中间四集，不能映射整季，也不占用先行集范围。\n\nhttps://bgm.tv/subject/607337 (page): 本条目为2026年5月1日开播的4话网络动画，别名为《凹凸世界：新生 第一季 第一篇章》，原作为七创社，动画制作为光和社；关联前作为2025年的先行集。\n\nhttps://bgm.tv/subject/607337/ep (page): 本篇仅有编号3、4、5、6四话，首播日期依次为2026年5月1日、8日、15日、22日，均未填写标题。\n\nhttps://www.bilibili.com/bangumi/play/ep3421553 (page): 官方播放页确认《凹凸世界·新生》正式剧集定档5月1日；停办百年的大赛重启、金为改变登格鲁星命运并寻找姐姐而参赛的剧情与本条目一致。\n\nhttps://www.sina.cn/media/6399877894 (search_snippet): 七创社2026年3月27日公告称，由光和社制作的《凹凸世界·新生》正式剧集于5月1日10点在哔哩哔哩播出。\n\nhttps://www.themoviedb.org/tv/296256 (api_snapshot): 旧映射的TV 296256详情接口返回HTTP 404，无法继续作为有效目标。\n\nhttps://www.themoviedb.org/tv/116753 (api_snapshot): TV 116753明确将《凹凸世界·新生》和《凹凸世界 第5季 Reborn》列为第5季别名；第5季名为《凹凸世界·Reborn》，简介与本条目一致。因此该季虽归入旧系列条目，内容身份确为新版。\n\nhttps://www.themoviedb.org/tv/116753/season/5 (api_snapshot): 第5季集表共7集、仅1页。第1—2集为2025年3月14日的先行集《预选赛（上／下）》；第3—6集分别为《竞技场》《紫堂家族》《前往寒冰湖》《幕后黑手》，日期依次为2026年5月1日、8日、15日、22日，与Bangumi四话逐一一致；第7集日期为2026年12月28日，不属于本篇章。\n\n备注：Bangumi四话未填写标题，无法双边核对集标题；逐集对应由四个首播日期、编号及篇章总量共同确认。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/607337; https://bgm.tv/subject/607337/ep; https://www.bilibili.com/bangumi/play/ep3421553; https://www.themoviedb.org/tv/296256; https://www.themoviedb.org/tv/296256/season/1",
-    "verifiedAt": "2026-09-17T00:37:35.487Z"
+    "source": "https://bgm.tv/subject/607337; https://bgm.tv/subject/607337/ep; https://www.bilibili.com/bangumi/play/ep3421553; https://www.sina.cn/media/6399877894; https://www.themoviedb.org/tv/296256; https://www.themoviedb.org/tv/116753; https://www.themoviedb.org/tv/116753/season/5",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
   "rules": [
     {
       "bangumiType": 0,
       "end": 6,
       "episodeStart": 3,
-      "season": 1,
+      "season": 5,
       "start": 3,
-      "tmdbId": 296256
+      "tmdbId": 116753
     }
   ],
   "schemaVersion": 1,
@@ -45,8 +45,8 @@
     {
       "episode": 3,
       "episodeEnd": 6,
-      "id": 296256,
-      "season": 1,
+      "id": 116753,
+      "season": 5,
       "type": "tv"
     }
   ]

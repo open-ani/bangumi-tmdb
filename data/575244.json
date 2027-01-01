@@ -255,15 +255,15 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 官方公告确认第三季从第70话开始；作品剧情、导演、制作方及首播时间与 TMDB 229192 一致。TMDB 第1季连续收录主线与其他作品，因此只取已核实属于本条目的第70—101集。第70—98集逐集比对了标题和日期；尚未播出的第99—101集，两站编号与排期一致。\n\nhttps://www.sina.cn/news/detail/5283574551938096.html (page): 动画官方微博确认《沧元图》第三季于2026年4月3日首播两集，即第70话《你为什么不开门》和第71话《天尊在此，天王滚蛋》。\n\nhttps://bgm.tv/subject/575244 (page): Bangumi 标明本条目为2026年4月3日开播的网络动画第三季，导演张毅立，制作方为神漫文化。\n\nhttps://www.themoviedb.org/tv/229192 (api_snapshot): TMDB 电视剧229192讲述孟川斩妖的故事；导演张毅立，制作公司包括神漫文化、天使文化和优酷。其条目将作品编为一个季。\n\nhttps://www.themoviedb.org/tv/229192/season/1 (api_snapshot): 已读取第1季全部两页。第67—69集为《东宁府的夏天》；第70—98集与本条目的编号、播出日期和标题逐集吻合，个别标题仅有标点差异。第99—101集列出的日期为2026年10月16日、23日、30日。\n\nhttps://bangumi.tv/subject/575244/ep (page): Bangumi 章节表从第70话起列出第三季；第99—101话的预定日期依次为2026年10月16日、23日、30日，与 TMDB 季表一致。\n\n备注：第99—101集尚未播出，TMDB 目前使用占位标题；如排期变动，需重新核对。；Bangumi 还预列第102—119话，但 TMDB 当前季表止于第101集；第三季最终范围及后续对应关系尚未核实。",
+    "evidence": "gpt-6.1-sol: 官方首播公告、制作人员与公司及逐集日期共同确认，本subject对应TMDB 229192第1季中的第70—119集。第70—109集已比对日期及标题；第110—119集两站编号、数量和预定排期一致，可纳入连续规则。该季还合收早期正篇和番外，故使用闭区间，并将旧映射上限101延长至119。\n\nhttps://bgm.tv/subject/575244 (page): Bangumi 将本条目标为2026年4月3日开播的网络动画第三季，又名年番；导演张毅立，动画制作神漫文化，出品方包括优酷、神漫文化和天使文化。\n\nhttps://www.sina.cn/news/detail/5283574551938096.html (page): 动画官方微博的转载公告明确第三季于2026年4月3日首播两集，分别为第70话和第71话，标题与本条目一致。\n\nhttps://www.themoviedb.org/tv/229192 (api_snapshot): TMDB 229192 为孟川斩妖故事的中国动画，导演张毅立，制作公司包括神漫文化、天使文化及优酷，与本条目的制作身份一致；TMDB 将系列合编为第1季。\n\nhttps://www.themoviedb.org/tv/229192/season/1 (api_snapshot): 已读取第1季全部3页，共121集。第67—69集为《东宁府的夏天》，第70—109集与Bangumi对应章节的日期逐一一致，标题基本对应，少数存在用词或标点差异。第110—119集为占位标题，日期逐一对应2027年1月1日至3月5日；另有第120—121集，不纳入本次范围。\n\nhttps://bgm.tv/subject/575244/ep (page): Bangumi 本篇章节为第70—119话，共50话；第70、71话同日首播，此后每周五更新。第70—109话有标题，第110—119话仅列排期，与TMDB相应集号及日期逐一一致。\n\n备注：第110—119集尚缺正式标题，后续应随实际播出核对排期变化。；Bangumi主体话数仍为“*”；TMDB另列第120—121集，但输入subject尚无相应章节，本次不据此推定第三季最终范围。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/575244; https://www.sina.cn/news/detail/5283574551938096.html; https://www.themoviedb.org/tv/229192; https://www.themoviedb.org/tv/229192/season/1; https://bangumi.tv/subject/575244/ep",
-    "verifiedAt": "2026-10-15T00:41:23.825Z"
+    "source": "https://bgm.tv/subject/575244; https://www.sina.cn/news/detail/5283574551938096.html; https://www.themoviedb.org/tv/229192; https://www.themoviedb.org/tv/229192/season/1; https://bgm.tv/subject/575244/ep",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 101,
+      "end": 119,
       "episodeStart": 70,
       "season": 1,
       "start": 70,
@@ -274,7 +274,7 @@
   "targets": [
     {
       "episode": 70,
-      "episodeEnd": 101,
+      "episodeEnd": 119,
       "id": 229192,
       "season": 1,
       "type": "tv"

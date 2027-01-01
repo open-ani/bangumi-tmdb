@@ -1,4 +1,5 @@
 {
+  "anidbId": 17780,
   "bangumiId": 411246,
   "episodes": [
     {
@@ -63,28 +64,48 @@
     }
   ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 1169112,
+      "targets": [
+        {
+          "episode": 53,
+          "id": 60572,
+          "season": 0,
+          "type": "tv"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "gpt-5.6-luna: TMDB 条目与 Bangumi 在日文原名、开播日期（2023-01-13）、完结日期（2023-03-24）、媒介及作品内容上完全对应，均为小智与皮卡丘故事的最终章《目标是宝可梦大师》。TMDB 详情确认该 TV 作品仅有第 1 季、共 11 集，并列出松本梨香、大谷育江等主要配音及汤山邦彦导演；季表确认第 1 季连续覆盖 2023-01-13 至 2023-03-24 的第 1—11 集，与 Bangumi 主体一致。Bangumi 的 totalEpisodeCount=12 是包含特别篇的总数，但主体 regularEpisodeCount=11，因此使用整季映射且不包含特别篇。\n\nhttps://api.bgm.tv/v0/subjects/411246 (api_snapshot): Bangumi API 确认作品为 TV，日文原名为「ポケットモンスター めざせポケモンマスター」，2023-01-13 开播，主体 11 集；简介描述小智与皮卡丘为成为宝可梦大师继续冒险，制作资料包含汤山邦彦、冨安大貴及 OLM TEAM KATO。\n\nhttps://www.themoviedb.org/tv/332721 (api_snapshot): TMDB 详情确认 ID 332721 的原始标题正是「ポケットモンスター めざせポケモンマスター」，2023-01-13 开播、2023-03-24 完结，共 1 季 11 集；主要配音包括松本梨香、大谷育江，导演列为汤山邦彦。\n\nhttps://www.themoviedb.org/tv/332721/season/1 (api_snapshot): TMDB 第 1 季实际季表包含连续的第 1—11 集，日期从 2023-01-13 至 2023-03-24，未混入其他作品或特别篇。\n\n脚本按放送日期核对生成逐集规则：11 个本篇章节与声明的 TMDB 范围逐一对应，11 对日期全部在 ±1 天内。",
+    "evidence": "gpt-6.1-sol: 确认映射至 TMDB 60572 的第 25 季第 47—57 集：11 集本篇的标题、放送日期及剧情逐集一致，官方公布的集数、制作人员和版本身份亦吻合。开播前特别节目对应第 0 季第 53 集，通过章节 ID 单独映射。旧 ID 332721 当前返回 404，应替换。\n\nhttps://www.themoviedb.org/tv/332721 (api_snapshot): 旧映射的 TV ID 332721 经 TMDB 详情接口查询返回 HTTP 404，当前不能继续采用。\n\nhttps://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_2.html (page): 电视东京官方确认本作于 2023-01-13 开播，全 11 话，讲述小智与皮卡丘追寻宝可梦大师梦想的最终章，小霞与小刚再次同行；总导演汤山邦彦、导演冨安大貴等与输入资料一致，并明确区分 2023 年 4 月开始的新主人公系列。\n\nhttps://www.themoviedb.org/tv/60572 (api_snapshot): TMDB 60572 详情将本作日文原名列为第八系列故事篇章的别名；制作公司包括 OLM、电视东京及小学馆集英社制作，主要配音包括松本梨香和大谷育江，最后放送日期为 2023-03-24。\n\nhttps://www.themoviedb.org/tv/60572/season/25 (api_snapshot): 第 25 季共 57 集，total_pages=1。本篇对应第 47—57 集，逐集标题及日期全部与输入吻合：47/01-13 起始之风、48/01-20 小智对小霞、49/01-27 小刚与天桐、50/02-03 冻原熊、51/02-10 杰尼龟消防队、52/02-17 同一轮月亮、53/02-24 乘龙、54/03-03 诅咒娃娃、55/03-10 火箭队逆袭、56/03-17 小智与拉帝欧斯、57/03-24 彩虹与宝可梦大师。该季前 46 集属于此前剧情，不能映射整季。\n\nhttps://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202301/25680_202301061855.html (page): 官方节目表确认 2023-01-06 播出开播前特别节目，内容为嘉宾回顾小智与皮卡丘的名场面及名曲，区别于 11 集剧情本篇。\n\nhttps://www.themoviedb.org/tv/60572/season/0 (api_snapshot): 第 0 季共 56 集，total_pages=1；第 53 集名为「サトシとピカチュウの冒険を盛り上げようSP」，日期为 2023-01-06，简介与官方开播前特别节目的内容一致，对应 Bangumi 特别篇 1169112。第 52 集则是 2022-12-23 的「遥かなる青い空」，不属于本 subject。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/411246; https://api.bgm.tv/v0/subjects/411246; https://www.themoviedb.org/tv/332721; https://www.themoviedb.org/tv/332721/season/1",
-    "verifiedAt": "2026-09-17T00:37:35.487Z"
+    "source": "https://bgm.tv/subject/411246; https://www.themoviedb.org/tv/332721; https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_2.html; https://www.themoviedb.org/tv/60572; https://www.themoviedb.org/tv/60572/season/25; https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202301/25680_202301061855.html; https://www.themoviedb.org/tv/60572/season/0",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
   "rules": [
     {
       "bangumiType": 0,
       "end": 11,
-      "episodeStart": 1,
-      "season": 1,
+      "episodeStart": 47,
+      "season": 25,
       "start": 1,
-      "tmdbId": 332721
+      "tmdbId": 60572
     }
   ],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 332721,
-      "season": 1,
+      "episode": 47,
+      "episodeEnd": 57,
+      "id": 60572,
+      "season": 25,
+      "type": "tv"
+    },
+    {
+      "episode": 53,
+      "id": 60572,
+      "season": 0,
       "type": "tv"
     }
   ]

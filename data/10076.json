@@ -64,17 +64,29 @@
     }
   ],
   "locked": false,
-  "overrides": [],
+  "overrides": [
+    {
+      "bangumiEpisodeId": 77794,
+      "targets": [
+        {
+          "episode": 1,
+          "id": 56106,
+          "season": 0,
+          "type": "tv"
+        }
+      ]
+    }
+  ],
   "provenance": {
-    "evidence": "gpt-5.6-luna: Bangumi subject 10076 的标题、别名、2010-12-10 开播日期、DLE/谷東/逢空万太制作信息及 12 个章节，与 TMDB TV 56106 第 2 季吻合。AniDB 7992 使用相同官方标题并记为 11 集，原因是仅统计电视播出的 11 集；第 12 集《後日談的な》是之后配信的未放送篇。官方公告确认该篇于 2011-04-01 配信，公开节目资料将其列为第 2 季第 12 集，TMDB 快照也显示该季共 12 集。因此应纳入完整第 2 季。第 1 季对应前传 Bangumi subject 18079，不应纳入。\n\nhttps://bgm.tv/subject/10076 (page): Bangumi 将该条目标为 TV，话数 12，2010-12-10 开播；导演谷東、原作逢空万太、动画制作 DLE、制作ソフトバンククリエイティブ，并列出第 01–12 章。\n\nhttps://anidb.net/anime/7992 (page): AniDB 7992 的官方标题为「這いよる!ニャルアニ リメンバー・マイ・ラブ(クラフト先生)」，记载为 11 集，时间为 2010-12-10 至 2011-02-26。\n\nhttps://ga.sbcr.jp/bunko_blog/cat384/016859/ (search_snippet): 官方 GA 文库公告说明追加第 12 集《後日談的な》，于 2011-04-01 配信。\n\nhttps://tv.apple.com/jp/episode/%E3%82%B4%E3%82%B8%E3%83%84%E3%83%80%E3%83%B3%E3%83%86%E3%82%AD%E3%83%8A/umc.cmc.557yc5y06mp0yg3ansx1y0j7g (search_snippet): 公开节目页面将《後日談的な》列为《這いよる！ニャルアニ》Season 2 Episode 12，日期为 2011-04-01。\n\nhttps://www.themoviedb.org/tv/56106 (api_snapshot): TMDB TV 56106 快照显示第 2 季名称为《這いよる!ニャルアニ リメンバー・マイ・ラブ(クラフト先生)》，首播 2010-12-10，共 12 集；第 1 季另为 9 集。\n\n脚本按放送日期核对生成逐集规则：12 个本篇章节与声明的 TMDB 范围逐一对应，11 对日期全部在 ±1 天内。",
+    "evidence": "gpt-6.1-sol: 作品标题、年代、剧情人物、制作公司及逐集日期确认本subject对应TMDB 56106第2季，并包含第0季第1集。现有映射需修正：当前第2季只有电视播出的11集，第1–11话日期逐一一致；第12话《後日談的な》属于未放送特别篇，应覆盖到S00E01。该篇盒装发行于2011年3月15日、网络配信于4月1日，两种日期口径不构成版本冲突。2009年第1季与2012年不同演绎均不纳入。\n\nhttps://bgm.tv/subject/10076 (page): Bangumi 将本作记为2010年12月10日开播的TV动画，共12话；原作逢空万太、导演谷東、动画制作DLE、制作ソフトバンククリエイティブ，并将2009年前作及2012年不同演绎分别列为关联作品。\n\nhttps://www.themoviedb.org/tv/56106 (api_snapshot): TMDB 56106 的剧情人物与本作一致，制作公司为DLE和SB Creative。第1季为2009年作品、9集；第2季使用完整的Remember My Love标题，2010年12月10日开播、11集；另有第0季特别篇。\n\nhttps://bgm.tv/subject/10076/ep (page): Bangumi章节表列出第1–11话的标题和播出日期，以及第12话《後日談的な》，后者时长5分33秒、未填播出日期。第8、10话标题为空。\n\nhttps://www.themoviedb.org/tv/56106/season/2 (api_snapshot): 第2季集表共11集，仅1页，已完整读取。与Bangumi第1–11话逐集比较，十一组播出日期全部相同；已有标题均吻合，第9话长标题在TMDB中被截断，第8、10集标题为《内容未定》。本季没有第12集。\n\nhttps://ga.sbcr.jp/bunko_blog/cat384/016859/ (page): GA文库官方公告明确将《後日談的な》称为本作第12话、TV未放送篇，说明其收录于Perfect Box，并于2011年4月1日开始网络配信。\n\nhttps://zh.wikipedia.org/wiki/%E8%A5%B2%E4%BE%86%EF%BC%81%E7%BE%8E%E5%B0%91%E5%A5%B3%E9%82%AA%E7%A5%9E (search_snippet): 检索结果记载《這いよる！ニャルアニ 1&2 パーフェクトボックス 特別限定版》发行日为2011年3月15日，本作内容为电视11话加未公开1话。\n\nhttps://www.themoviedb.org/tv/56106/season/0 (api_snapshot): 第0季集表共1集，仅1页；第1集日期为2011年3月15日、时长5分钟。日文标题为通用的《第1話》，英文标题明确为《Remember My Love(craft-sensei) Special》，与官方确认的本作唯一未放送第12话及盒装发行日期吻合。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/10076; https://anidb.net/anime/7992; https://ga.sbcr.jp/bunko_blog/cat384/016859/; https://tv.apple.com/jp/episode/%E3%82%B4%E3%82%B8%E3%83%84%E3%83%80%E3%83%B3%E3%83%86%E3%82%AD%E3%83%8A/umc.cmc.557yc5y06mp0yg3ansx1y0j7g; https://www.themoviedb.org/tv/56106",
-    "verifiedAt": "2026-09-15T11:35:23.844Z"
+    "source": "https://bgm.tv/subject/10076; https://www.themoviedb.org/tv/56106; https://bgm.tv/subject/10076/ep; https://www.themoviedb.org/tv/56106/season/2; https://ga.sbcr.jp/bunko_blog/cat384/016859/; https://zh.wikipedia.org/wiki/%E8%A5%B2%E4%BE%86%EF%BC%81%E7%BE%8E%E5%B0%91%E5%A5%B3%E9%82%AA%E7%A5%9E; https://www.themoviedb.org/tv/56106/season/0",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 12,
+      "end": 11,
       "episodeStart": 1,
       "season": 2,
       "start": 1,
@@ -86,6 +98,12 @@
     {
       "id": 56106,
       "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 1,
+      "id": 56106,
+      "season": 0,
       "type": "tv"
     }
   ]

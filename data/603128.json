@@ -1,0 +1,31 @@
+{
+  "bangumiId": 603128,
+  "episodes": [],
+  "locked": false,
+  "overrides": [],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 作品身份匹配。Bangumi 使用未分季的系列名称和系列整体简介，未限定某季，故对应 TMDB 88393 的本篇三季，共64集。创作者、制作公司、幼儿版主角、剧情及 Netflix 发行身份相符，可区别于母系列和独立节庆作品。Bangumi 没有章节记录，因此不生成逐集规则。\n\nhttps://www.themoviedb.org/tv/88393 (api_snapshot): TMDB 88393 为2019年首播的印度动画系列，讲述力大无穷的幼儿比姆在印度小镇的冒险；制作公司为 Green Gold Animation，共3季64集，与输入的剧情、年份及版本相符。\n\nhttps://www.netflix.com/title/80211492 (page): Netflix 官方页面确认本作由拉吉夫·奇拉卡创作，共3季，是以幼儿比姆为主角的短篇剧情动画；页面展示的前10集标题及剧情与 TMDB 第1季一致。\n\nhttps://en.wikipedia.org/wiki/Mighty_Little_Bheem (page): 系列资料列出本篇三季分别为21、28、15集，并将排灯节、洒红节、风筝节及泰姬陵短片另列为特别作品；其系列简介与输入简介一致。\n\nhttps://www.themoviedb.org/tv/88393/season/1 (api_snapshot): 已读取第1季完整集表：21集，均标记2019年4月12日上线，内容为本作常规短篇，分页共1页。\n\nhttps://www.themoviedb.org/tv/88393/season/2 (api_snapshot): 已读取第2季完整集表：28集，均标记2019年8月30日上线，内容延续本作日常冒险，分页共1页。\n\nhttps://www.themoviedb.org/tv/88393/season/3 (api_snapshot): 已读取第3季完整集表：15集，均标记2020年9月25日上线，未混入另行发行的节庆作品，分页共1页。\n\n备注：输入将2019.4.2填在放送星期字段；TMDB及系列资料均记载首播为2019年4月12日。；第3季上线日期存在来源差异：TMDB为2020年9月25日，维基百科为9月18日；不影响季身份，但逐集日期仍需官方历史排期复核。；Bangumi 章节为空，无法核实其章节编号、标题及逐集对应关系。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/603128; https://www.themoviedb.org/tv/88393; https://www.netflix.com/title/80211492; https://en.wikipedia.org/wiki/Mighty_Little_Bheem; https://www.themoviedb.org/tv/88393/season/1; https://www.themoviedb.org/tv/88393/season/2; https://www.themoviedb.org/tv/88393/season/3",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
+  },
+  "rules": [],
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": 88393,
+      "season": 1,
+      "type": "tv"
+    },
+    {
+      "id": 88393,
+      "season": 2,
+      "type": "tv"
+    },
+    {
+      "id": 88393,
+      "season": 3,
+      "type": "tv"
+    }
+  ]
+}

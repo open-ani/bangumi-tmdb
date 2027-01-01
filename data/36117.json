@@ -1,20 +1,116 @@
 {
   "bangumiId": 36117,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 152889,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 152890,
+      "sort": 2,
+      "type": 0
+    },
+    {
+      "id": 152891,
+      "sort": 3,
+      "type": 0
+    },
+    {
+      "id": 152892,
+      "sort": 4,
+      "type": 0
+    },
+    {
+      "id": 152893,
+      "sort": 5,
+      "type": 0
+    },
+    {
+      "id": 152894,
+      "sort": 6,
+      "type": 0
+    },
+    {
+      "id": 152895,
+      "sort": 7,
+      "type": 0
+    },
+    {
+      "id": 152896,
+      "sort": 8,
+      "type": 0
+    },
+    {
+      "id": 152897,
+      "sort": 9,
+      "type": 0
+    },
+    {
+      "id": 152898,
+      "sort": 10,
+      "type": 0
+    },
+    {
+      "id": 152899,
+      "sort": 11,
+      "type": 0
+    },
+    {
+      "id": 152900,
+      "sort": 12,
+      "type": 0
+    },
+    {
+      "id": 152901,
+      "sort": 13,
+      "type": 0
+    },
+    {
+      "id": 152902,
+      "sort": 14,
+      "type": 0
+    },
+    {
+      "id": 152903,
+      "sort": 15,
+      "type": 0
+    },
+    {
+      "id": 152904,
+      "sort": 16,
+      "type": 0
+    },
+    {
+      "id": 152905,
+      "sort": 17,
+      "type": 0
+    }
+  ],
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "Imported existing BangumiExtLinker correspondence.",
-    "method": "seed",
-    "source": "https://github.com/Rhilip/BangumiExtLinker/blob/8f853e6bf9d6cb382448091ce3afaf2d9cdb0a3f/data/anime_map.json",
-    "verifiedAt": null
+    "evidence": "gpt-6.1-sol: 本 subject 对应1969年原版电视动画的完整第一季。首播年份、制作公司、17集总量及逐集标题均吻合，前15话日期完全一致；末两话日期经外部集表交叉核实，仍可明确一一对应。旧映射指向2021年重聚特别节目，应予替换。\n\nhttps://www.themoviedb.org/tv/926 (api_snapshot): TMDB 926 为原版电视动画《Scooby-Doo, Where Are You!》，首播于1969年9月13日，制作公司为 Hanna-Barbera Cartoons；剧情围绕史酷比与四名伙伴乘车调查神秘事件。\n\nhttps://www.themoviedb.org/tv/926/season/1 (api_snapshot): 第一季集表共17集，仅1页。全部标题与 Bangumi 第1至17话按顺序一致，仅存在大小写差异；前15话播出日期也全部一致。TMDB 第16、17集日期分别为1970年1月10日、1月17日。\n\nhttps://www.bcdb.com/cartoons/169-scooby-doo-where-are-you (search_snippet): BCDB 动画集表确认本作由 Hanna-Barbera 制作，第一季第16话于1970年1月10日播出，第17话于1月17日播出，支持 TMDB 的日期记录。\n\nhttps://www.themoviedb.org/movie/833516 (api_snapshot): 旧映射 movie 833516 实为2021年10月29日推出的40分钟重聚特别节目《Scooby-Doo, Where Are You Now!》，IMDb 为 tt15554066，与1969年17集电视动画不是同一作品。\n\n备注：输入的第16、17话日期分别为1969年12月27日和1970年1月3日，与 TMDB 及 BCDB 均相差两周；标题与集序一致，映射无歧义。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/36117; https://www.themoviedb.org/tv/926; https://www.themoviedb.org/tv/926/season/1; https://www.bcdb.com/cartoons/169-scooby-doo-where-are-you; https://www.themoviedb.org/movie/833516",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 17,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 926
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 833516,
-      "type": "movie"
+      "id": 926,
+      "season": 1,
+      "type": "tv"
     }
   ]
 }

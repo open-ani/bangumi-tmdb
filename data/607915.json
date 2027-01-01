@@ -265,15 +265,15 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "codex: 确认对应TMDB 106449第1季中的“慕兰之战”篇章。制作班底、剧情、首播日期和首日双集安排相符；177—191集标题及日期逐集一致，192—206集已有明确且一致的排期，因此仅提交已核实的177—206集范围。\n\nhttps://www.themoviedb.org/tv/106449 (api_snapshot): TMDB 106449 为2020年开播的《凡人修仙传》动画系列，导演王裕仁，制作公司包含哔哩哔哩、万维猫动画和原力动画，与输入的制作信息一致；采用第1季连续编号。\n\nhttps://www.themoviedb.org/tv/106449/season/1 (api_snapshot): 已读取第1季集表第3、4页（共4页）：第176集为上一篇章结尾；177—191集标题逐集对应“慕兰之战01—15”，播出日期均与输入一致。192—206集虽使用通用标题，但已列出的每周六排期与输入逐集一致，至2026年12月26日。集表止于206集。\n\nhttps://www.ithome.com/0/963/791.htm (search_snippet): 开播报道确认“慕兰之战”为2026年6月13日开播的52集动画年番，从全系列第177集开始，首日会员可看177—178集，此后每周六更新；与输入的版本、集数和排期一致。\n\nhttps://www.themoviedb.org/tv/318729/season/10 (api_snapshot): 另一个同名条目318729将“慕兰之战”编为第10季；实际季表仅有第1—17集及第52集，存在大段缺集。本次选择制作资料更完整、连续集表更齐全的106449。\n\n备注：这是部分映射：Bangumi 207—228集在所选TMDB季表中尚无记录，保留未映射，待集表补齐后核对。；192—206集尚未播出，TMDB标题仍为占位名称；当前对应依据为已确认的52集篇章、连续集号与逐集一致的排期，后续改期需复核。",
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 106449 第1季中的“慕兰之战”篇章。剧情、制作人员、媒介、52集规划及首日双集安排一致；177—213集标题和日期已逐集核对，可将旧映射延长至213集。该季同时包含此前篇章，因此仅提交已核实的部分季范围。\n\nhttps://www.themoviedb.org/tv/106449 (api_snapshot): TMDB 106449 是2020年开播的《凡人修仙传》动画系列，导演为王裕仁，制作公司包括哔哩哔哩、原力动画及万维猫动画；采用第1季连续编号，与本 subject 所属动画版本一致。\n\nhttps://www.themoviedb.org/tv/106449/season/1 (api_snapshot): 实际读取第1季第3、4页，total_pages=4。第176集为“重返天南24”；第177—213集依次为“慕兰之战01—37”，标题及日期与输入逐集一致，包括177、178集同于2026年6月13日播出。当前集表止于213集，日期为2027年2月13日。\n\nhttps://www.ithome.com/0/963/791.htm (search_snippet): 开播报道确认“慕兰之战”为52集动画年番，2026年6月13日在B站开播，从全系列第177集开始，首日会员可看177—178集，此后每周六更新；原作、制作公司及媒介与输入一致。\n\nhttps://www.ithome.com/1/030/749.htm (search_snippet): 2026年11月报道确认“慕兰之战”覆盖全系列177—228集；“边界之战”是该年番内部的高潮章节，并非另开一季。报道列出的总导演、总编剧王裕仁与输入相符。\n\n备注：Bangumi 214—228集尚未出现在当前 TMDB 季表中，暂留未映射，待补齐后核对。；207—213集尚未播出，当前标题、集号及明确排期均与输入一致；如后续改期，需要复核。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/607915; https://www.themoviedb.org/tv/106449; https://www.themoviedb.org/tv/106449/season/1; https://www.ithome.com/0/963/791.htm; https://www.themoviedb.org/tv/318729/season/10",
-    "verifiedAt": "2026-09-17T00:37:35.487Z"
+    "source": "https://bgm.tv/subject/607915; https://www.themoviedb.org/tv/106449; https://www.themoviedb.org/tv/106449/season/1; https://www.ithome.com/0/963/791.htm; https://www.ithome.com/1/030/749.htm",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 206,
+      "end": 213,
       "episodeStart": 177,
       "season": 1,
       "start": 177,
@@ -284,7 +284,7 @@
   "targets": [
     {
       "episode": 177,
-      "episodeEnd": 206,
+      "episodeEnd": 213,
       "id": 106449,
       "season": 1,
       "type": "tv"

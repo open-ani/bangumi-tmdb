@@ -1,20 +1,35 @@
 {
   "anidbId": 1487,
   "bangumiId": 73314,
-  "episodes": [],
+  "episodes": [
+    {
+      "id": 270325,
+      "sort": 1,
+      "type": 0
+    },
+    {
+      "id": 270326,
+      "sort": 2,
+      "type": 0
+    }
+  ],
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "Imported existing BangumiExtLinker correspondence.",
-    "method": "seed",
-    "source": "https://github.com/Rhilip/BangumiExtLinker/blob/8f853e6bf9d6cb382448091ce3afaf2d9cdb0a3f/data/anime_map.json",
-    "verifiedAt": null
+    "evidence": "gpt-6.1-sol: 该subject合并记录1986年原版与1996年续篇，TMDB分别按两部movie收录。年份、发行跨度、剧情承接、时长及制作人员共同支持71444和71449；旧映射仅覆盖原版。完璧版另有Bangumi条目，予以区分。两个章节缺少标题与日期，因此只提交作品范围，不按编号猜测逐章对应。\n\nhttps://bgm.tv/subject/73314 (page): 条目标为两话 OVA，起止日期为1986年5月21日至1996年3月1日；简介区分原作、完璧版与续篇，评论也分别讨论第一部、第二部及完璧版，支持本条目合并收录原作与续篇。\n\nhttps://bgm.tv/subject/73314/ep (page): 章节列表只有编号1、2，没有标题和发行日期，无法据此独立核实两个章节ID各自对应的影片。\n\nhttps://www.themoviedb.org/movie/71444 (api_snapshot): 71444是1986年的《装鬼兵MDガイスト》，45分钟；剧情为被卫星幽禁的改造士兵重返战场，导演包含池田はやと，编剧三条陆，配音包含若本规夫、平野文、野岛昭生，符合原版身份。\n\nhttps://www.allcinema.net/cinema/88791 (page): 原版为1986年5月21日发行的45分钟原创录像动画，导演池田はやと，主演若本纪昭、平野文、野岛昭生，与71444的版本、时长及人员一致。\n\nhttps://www.themoviedb.org/movie/71449 (api_snapshot): 71449是《装鬼兵MDガイスト2》，发行日期1996年3月1日，45分钟，大畑晃一导演、三条陆编剧；剧情承接前作启动死亡兵器后的灾难，属于续篇。\n\nhttps://www.allcinema.net/cinema/235631 (page): 《M.D. GEIST II DEATH FORCE》别名《装鬼兵M.D.ガイスト2～デスフォース～》，为1996年3月1日发行的原创录像动画，大畑晃一导演，与71449及Bangumi条目结束日期吻合。\n\nhttps://bgm.tv/subject/720469 (page): 完璧版另立为subject 720469，标明一话、1996年3月1日发行、50分钟，是增加新战斗场景的导演剪辑版；不能把它当作续篇或原版的第二话。\n\n备注：TMDB将原版日期记为1986年8月13日，与Bangumi及allcinema的1986年5月21日存在差异；剧情、时长、导演和原版配音仍一致。；章节270325、270326均无标题与日期，暂不设置overrides；需要补充逐章发行资料后确认各自对应关系。；71449的部分配音资料与allcinema不一致，但续篇标题、发行日期、剧情及导演、编剧吻合。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/73314; https://bgm.tv/subject/73314/ep; https://www.themoviedb.org/movie/71444; https://www.allcinema.net/cinema/88791; https://www.themoviedb.org/movie/71449; https://www.allcinema.net/cinema/235631; https://bgm.tv/subject/720469",
+    "verifiedAt": "2027-01-01T03:22:30.470Z"
   },
   "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
       "id": 71444,
+      "type": "movie"
+    },
+    {
+      "id": 71449,
       "type": "movie"
     }
   ]
