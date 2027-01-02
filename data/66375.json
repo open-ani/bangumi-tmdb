@@ -8,29 +8,29 @@
     }
   ],
   "locked": false,
-  "overrides": [],
-  "provenance": {
-    "evidence": "脚本按放送日期识别作品：以「ノ・ゾ・キ・ア・ナ」「偷·窥·的·小·洞」「偷窥洞」「偷窥孔」「孔中窥见真理之貌」搜索得到 2 个 TV、2 个电影候选；tv/251053「ノ・ゾ・キ・ア・ナ」第 1 季整季与 1 个本篇章节逐一对应，1 对日期全部在 ±1 天内；其他候选没有吻合的集序列。",
-    "method": "deterministic",
-    "source": "https://bgm.tv/subject/66375; https://www.themoviedb.org/tv/251053",
-    "verifiedAt": "2026-09-18T19:06:50.005Z"
-  },
-  "rules": [
+  "overrides": [
     {
-      "bangumiType": 0,
-      "end": 1,
-      "episodeStart": 1,
-      "season": 1,
-      "start": 1,
-      "tmdbId": 251053
+      "bangumiEpisodeId": 247925,
+      "targets": [
+        {
+          "id": 235407,
+          "type": "movie"
+        }
+      ]
     }
   ],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 对应 TMDB movie/235407，无季号。原始发行日期、单话OVA形式、剧情、导演、原作、制作公司及配音阵容共同确认作品身份；唯一本篇章节对应整部电影条目。旧TV映射已不可用，2014年同名真人作品应排除。\n\nhttps://www.themoviedb.org/movie/235407 (api_snapshot): TMDB movie/235407 为2013年动画《ノ・ゾ・キ・ア・ナ》，日期2013-02-28；制作公司为 Studio Fantasia，导演西岛克彦，原作本名ワコウ，声优及角色与本 subject 一致，剧情同为城户龙彦与生野绘美琉通过墙洞互相窥视。\n\nhttps://www.amiami.jp/top/detail/detail?gcode=BOK-9040 (page): 第13卷附OVA限定版商品页标明发售日2013-02-28，并附动画DVD，与输入唯一章节的标题、日期和媒介一致。\n\nhttps://tohoentertainmentonline.com/shop/g/gTBR23121D/ (page): 东宝官方确认动画增量版于2013-05-24发行，约55分钟；导演西岛克彦、原作本名ワコウ及主要声优与TMDB动画条目一致。\n\nhttps://www.themoviedb.org/tv/251053 (api_snapshot): 旧映射 tv/251053 的详情接口返回HTTP 404，无法继续作为有效映射。\n\nhttps://www.themoviedb.org/tv/125182 (api_snapshot): 同名 tv/125182 日期为2014-07-02，共8集，主演池田ショコラ、篤海，导演佃谦介，与2013年单话动画的人员和媒介不符。\n\nhttps://www.spoinc.jp/lineup/list/detail/nozokiana/ (page): SPO官方明确2014年作品为真人改编，演员和导演与 tv/125182 相符，因此排除该同名候选。\n\n备注：TMDB标注56分钟，接近官方约55分钟的增量版；其发行日期则采用原始附书DVD日期。该条目未细分剪辑版本，本映射确认作品及单话对应，不保证具体片源为原始DVD剪辑或增量版。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/66375; https://www.themoviedb.org/movie/235407; https://www.amiami.jp/top/detail/detail?gcode=BOK-9040; https://tohoentertainmentonline.com/shop/g/gTBR23121D/; https://www.themoviedb.org/tv/251053; https://www.themoviedb.org/tv/125182; https://www.spoinc.jp/lineup/list/detail/nozokiana/",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
+  },
+  "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 251053,
-      "season": 1,
-      "type": "tv"
+      "id": 235407,
+      "type": "movie"
     }
   ]
 }

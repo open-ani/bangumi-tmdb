@@ -70,10 +70,10 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: Bangumi 条目记载2024年1月8日至11月25日播出、共13集。候选作品在此期间恰有第2季末3集和第3季10集，集数及首末日期吻合，因此对应范围跨越 TMDB 两季。Bangumi 各话缺少标题和播出日期，无法核实各 sort 与 TMDB 集号的逐集关系，故不填写规则。\n\nhttps://www.themoviedb.org/tv/205118 (api_snapshot): 《Me & Mickey》由 Disney Television Animation 制作；第2季第48至50集分别于2024年1月8日、15日、22日播出。\n\nhttps://www.themoviedb.org/tv/205118 (api_snapshot): 同一作品第3季共10集，播出日期从2024年8月19日至11月25日。上述两段合计13集，首末日期与 Bangumi 条目一致。\n\n备注：Bangumi 各话均无标题和播出日期，尚不能确认第1至13话各自对应的 TMDB 集号。",
+    "evidence": "gpt-6.1-sol: 可确认该 subject 覆盖 TMDB 205118 第2季48至50集及第3季全部10集。13集资料版本的各集主题、标题和日期均能与这两段集表对应，且总量、首播及完结日期与 Bangumi 输入一致；官方公告也确认露营篇于2024年8月开始。Bangumi 各章节均无标题和日期，无法独立核实 sort 的逐集顺序，因此仅提交已确认的作品范围，保留空规则。\n\nhttps://www.themoviedb.org/tv/205118 (api_snapshot): TMDB 205118 是 Disney Television Animation 制作的幼儿互动动画短片系列《Me & Mickey》，首播于2022年6月27日，米老鼠由 Bret Iwan 配音；媒介、角色及系列身份吻合。\n\nhttps://www.themoviedb.org/tv/205118/season/2 (api_snapshot): 第2季共50集，已读取完整集表。第48至50集分别为魔术表演、花絮及情人节主题，播出日期依次为2024年1月8日、15日、22日，与外部13集版本的前三集逐一吻合。\n\nhttps://www.themoviedb.org/tv/205118/season/3 (api_snapshot): 第3季完整集表共10集，2024年8月19日至11月25日播出；露营准备、抵达营地、营火观星、寻找游戏、露营音乐录像、万圣节滤镜、米妮日志、猜谜、热狗歌曲及更多花絮，与外部13集版本的后十集标题及日期逐一吻合。\n\nhttps://thetvdb.com/series/me-and-mickey/seasons/official/3 (page): TVDB 将2024年1月8日至11月25日的上述短片列为第3季，共13集；其前三集对应 TMDB 第2季48至50集，后十集对应 TMDB 第3季。该集表与输入的总集数和首末日期一致。\n\nhttps://abc13.com/amp/post/disney-jr-lets-play-celebrates-summer-new-specials/15061391/ (page): 迪士尼旗下 ABC 电视台的2024年夏季节目公告明确说明：《Me & Mickey》第3季为露营主题的日志式短片，2024年8月19日在 Disney Jr. 首播，支持 TMDB 第3季的身份及起始日期。\n\nhttps://www.youtube.com/watch?v=bpr6BB2Hu1I (search_snippet): Disney Jr. 官方发布的第3季合集说明列出十部短片，与 TMDB 第3季的十集内容一致，进一步确认官方第3季与13集资料版本存在分季口径差异。\n\n备注：Bangumi 的13个章节只有序号，缺少标题和放送日期；不能仅借用 TVDB 的顺序生成逐集规则。；Bangumi／TVDB 的13集第3季口径与官方／TMDB 的10集第3季口径不同；后续补齐章节信息时需按内容核对跨季关系。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/709286; https://www.themoviedb.org/tv/205118",
-    "verifiedAt": "2026-10-07T01:41:14.710Z"
+    "source": "https://bgm.tv/subject/709286; https://www.themoviedb.org/tv/205118; https://www.themoviedb.org/tv/205118/season/2; https://www.themoviedb.org/tv/205118/season/3; https://thetvdb.com/series/me-and-mickey/seasons/official/3; https://abc13.com/amp/post/disney-jr-lets-play-celebrates-summer-new-specials/15061391/; https://www.youtube.com/watch?v=bpr6BB2Hu1I",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
   },
   "rules": [],
   "schemaVersion": 1,
@@ -86,8 +86,6 @@
       "type": "tv"
     },
     {
-      "episode": 1,
-      "episodeEnd": 10,
       "id": 205118,
       "season": 3,
       "type": "tv"

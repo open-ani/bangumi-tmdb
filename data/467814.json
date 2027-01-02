@@ -13,24 +13,28 @@
       "bangumiEpisodeId": 1276298,
       "targets": [
         {
-          "id": 698916,
-          "type": "movie"
+          "episode": 3,
+          "id": 31910,
+          "season": 0,
+          "type": "tv"
         }
       ]
     }
   ],
   "provenance": {
-    "evidence": "脚本按上映日期识别电影：以「NARUTO -ナルト- 疾風伝 サニー・サイド・バトル!!!」「Sunny Side Battle!」搜索得到 0 个 TV、1 个电影候选；movie/698916「NARUTO-ナルト-疾風伝サニー・サイド・バトル」上映日期 2013-10-06 与 Bangumi 放送日期相差不超过 3 天，且是唯一吻合的候选。",
-    "method": "deterministic",
-    "source": "https://bgm.tv/subject/467814; https://www.themoviedb.org/movie/698916",
-    "verifiedAt": "2026-09-18T19:06:50.005Z"
+    "evidence": "gpt-6.1-sol: 本 subject 对应 TMDB《火影忍者 疾风传》第0季第3集。单话短片的标题、2013年10月6日公开日期及鼬为佐助煎蛋的剧情一致；2014年9月11日是游戏预约特典发行日期，并非另一版本。仅映射该特别篇，不包含第0季其他短片；旧电影ID当前返回404。\n\nhttps://bgm.tv/subject/467814 (page): Bangumi 标为单话 OVA，别名 Sunny Side Battle!；记载2013年10月6日上映、2014年9月11日发行，是动画巡展公开后作为游戏预约特典提供的短片。\n\nhttps://bgm.tv/ep/1276298 (page): 唯一章节1276298的首播日期为2013年10月6日，时长11分26秒。\n\nhttps://game.watch.impress.co.jp/docs/news/654763.html (page): GAME Watch 的2014年报道确认，该短片曾在 Jump Super Anime Tour 2013 限定公开，后成为9月11日发售游戏的预约特典，并提及片中的鼬围裙造型。\n\nhttps://api.themoviedb.org/3/movie/698916 (api_snapshot): 旧映射 movie/698916 的详情接口返回 HTTP 404，无法继续作为有效电影目标。\n\nhttps://www.themoviedb.org/tv/31910 (api_snapshot): TMDB 31910 为2007年开始的《火影忍者 疾风传》，制作公司包含 Pierrot；详情将第0季描述为短片集合。\n\nhttps://www.themoviedb.org/tv/31910/season/0 (api_snapshot): 第0季真实集表共3集、仅1页；第3集为 Sunny Side Battle!，日期2013年10月6日，简介为宇智波兄弟、万花筒写轮眼与煎蛋的喜剧故事，与本短片的标题、日期和剧情吻合。其余两集为其他短片。\n\n备注：TMDB 将时长记为10分钟，Bangumi 章节记为11分26秒；时长元数据存在差异，但标题、日期、剧情与发行背景一致。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/467814; https://bgm.tv/ep/1276298; https://game.watch.impress.co.jp/docs/news/654763.html; https://api.themoviedb.org/3/movie/698916; https://www.themoviedb.org/tv/31910; https://www.themoviedb.org/tv/31910/season/0",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
   },
   "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 698916,
-      "type": "movie"
+      "episode": 3,
+      "id": 31910,
+      "season": 0,
+      "type": "tv"
     }
   ]
 }

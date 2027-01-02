@@ -265,15 +265,15 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 本作接续前作第26集，TMDB则把两作连续编入281233第1季。已播出的第27—43集可按标题、剧情、编号和周更顺序逐集对应；第44—52集在两站均有连续排期，因此列入已确认的部分季范围，暂不写入逐集规则。\n\nhttps://bgm.tv/subject/646611 (page): Bangumi 将本作列为2026年6月21日开播的52集网络动画续作，原作是耳根《光阴之外》，由优酷参与出品。\n\nhttps://bgm.tv/subject/646611/ep (page): 章节表从第27集连续编号至第78集；已播出的第27—42集标题与TMDB对应集一致，Bangumi标注每周日播出。\n\nhttps://www.themoviedb.org/tv/281233 (api_snapshot): TMDB 281233是2025年12月28日首播的《光阴之外》，剧情主角为许青，出品公司包含优酷；目前仅列第1季。\n\nhttps://www.themoviedb.org/tv/281233/season/1 (api_snapshot): 已读取第1季完整集表（total_pages=1）：第1—26集对应前作；第27—43集与本作的编号、已知标题及每周播出顺序吻合。第44—52集已有排期，第53—78集尚未列出。\n\n备注：Bangumi与TMDB的第27—52集标注日期持续相差一天，原因未核实。；第44—52集尚未播出，待播出后核对实际标题与日期，再补充逐集规则。；Bangumi规划至第78集，但TMDB季表目前止于第52集；第53—78集须待TMDB补充真实集表后核对。\n\n脚本按放送日期延长逐集规则 9 集。",
+    "evidence": "gpt-6.1-sol: 本作对应TMDB 281233第1季第27—78集。TMDB将前作26集与本作52集连续编入同一季，不能按Bangumi“第二季”名称改填TMDB第2季。作品身份由原作、制作方、许青的末世修行剧情及年番开播公告交叉确认；完整季表现已补至第78集，可将旧范围27—52扩展为27—78。已播第27—54集按标题、集号及一致的周更日期偏移核实，提交连续规则；后续章节暂留空。\n\nhttps://bgm.tv/subject/646611 (page): Bangumi 将本作列为2026年6月21日开播的52集WEB续作，别名为《光阴之外 年番》；原作为耳根，动画制作为飞鱼映画、伊恩动漫，出品方包括优酷。\n\nhttps://bgm.tv/subject/646611/ep (page): 章节连续编号为27—78；第27—54集已有标题及播出记录，第55—78集列出2027年1月3日至6月13日的每周日排期。\n\nhttps://www.themoviedb.org/tv/281233 (api_snapshot): TMDB 原名搜索《光阴之外》返回 TV 281233。详情确认其于2025年12月28日首播，主角为许青，制作公司包括优酷，别名包括 Beyond Time's Gaze；仅有第1季，共78集。\n\nhttps://www.themoviedb.org/tv/281233/season/1 (api_snapshot): 已读取第1季全部两页集表（total_pages=2）。第27—78集共52集，排期为2026年6月20日至2027年6月12日，每集均比Bangumi早一天。第27—54集标题逐集吻合，仅第43集标点及第51集“除恶务尽／除恶务尽”的文字存在差异；第55—78集已有真实条目及连续排期，但暂无实质标题、简介。\n\nhttps://www.sina.cn/news/detail/5311808207847757.html (search_snippet): 优酷动漫认证账号的开播公告明确：年番于2026年6月20日开始，每周六18点抢先看，与TMDB日期及周更节奏一致。\n\nhttps://ent.china.com.cn/2025-12/29/content_43322119.shtml (search_snippet): 开播报道确认该动画改编自耳根同名小说，由优酷、不可能的世界联合出品，伊恩动漫、飞鱼映画承制，讲述末世少年许青的修行故事；年份、制作方、原作及剧情与所核对条目一致。\n\n备注：Bangumi日期持续比TMDB晚一天；TMDB与官方周六抢先看公告一致，但Bangumi周日日期所代表的具体发行安排未明确。；第51集Bangumi标题为“除恶务尽”，TMDB为“除恶务尽”的异字写法；其集号、相邻标题及日期序列支持同集对应。；第55—78集尚缺实际标题及播出内容，已确认规划范围与排期，暂不生成逐集规则。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/646611; https://bgm.tv/subject/646611/ep; https://www.themoviedb.org/tv/281233; https://www.themoviedb.org/tv/281233/season/1",
-    "verifiedAt": "2026-11-13T02:45:12.149Z"
+    "source": "https://bgm.tv/subject/646611; https://bgm.tv/subject/646611/ep; https://www.themoviedb.org/tv/281233; https://www.themoviedb.org/tv/281233/season/1; https://www.sina.cn/news/detail/5311808207847757.html; https://ent.china.com.cn/2025-12/29/content_43322119.shtml",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 52,
+      "end": 54,
       "episodeStart": 27,
       "season": 1,
       "start": 27,
@@ -284,7 +284,7 @@
   "targets": [
     {
       "episode": 27,
-      "episodeEnd": 52,
+      "episodeEnd": 78,
       "id": 281233,
       "season": 1,
       "type": "tv"

@@ -70,12 +70,21 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 作品名称、制作方、Netflix 播出日期、13 集规模及续作时间共同指向 TMDB 69919 的第 1 季。Bangumi 的逐日日期对应 Rai Gulp 播出，候选日期对应整季 Netflix 上线。候选缺少具体集标题，无法独立核实逐集顺序，因此暂不填写章节映射。\n\nhttps://www.themoviedb.org/tv/69919 (api_snapshot): 候选《World of Winx》由 Rainbow 制作；第 1 季于 2016-11-04 首播，共 13 集，与 Bangumi 注明的 Netflix 播出日期和本篇集数一致。候选第 2 季于 2017 年 6 月播出，与 Bangumi 所列续作时间相符。\n\nhttps://www.themoviedb.org/tv/69919 (api_snapshot): 候选第 1 季的 13 集均标为 2016-11-04，标题仅为“第1話”至“第13話”，没有可与 Bangumi 逐集核对的剧情标题。\n\n备注：TMDB 第 1 季各集只有序号标题且日期相同，现有数据不足以逐集核对 Bangumi 的意大利语标题及 Rai Gulp 播出顺序。",
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 69919《World of Winx》第1季完整13集。制作方、创作者、动画媒介、剧情及季规模一致；实际读取的意大利语季表已具备全部真实集名，与Bangumi第1至13话逐一相符，可建立连续映射。2016与2017的日期差异分别来自Netflix整季上线和Rai Gulp意大利首播，并非不同版本。\n\nhttps://www.themoviedb.org/tv/69919 (api_snapshot): 以原名 World of Winx 搜索得到 TV 69919；详情确认制作公司为 Rainbow，全作两季共26集。第1季为13集、2016-11-04上线，剧情为仙灵组以WOW选秀节目星探身份寻找天才并调查绑架者，与本 subject 一致。\n\nhttps://www.themoviedb.org/tv/69919/season/1 (api_snapshot): 实际读取第1季意大利语集表，共13集，total_pages=1。第1至13集标题逐一与输入的 Bangumi 意大利语标题一致，顺序完全相同；全部日期为2016-11-04。该季完整覆盖本 subject。\n\nhttps://it.wikipedia.org/wiki/Episodi_di_World_of_Winx_(prima_stagione) (page): 意大利第1季逐集表列出全部13集，标题及2017-01-28至2017-02-07的Rai Gulp播出日期均与输入一致，包括2月5日的第9、10集及2月6日的第11、12集。\n\nhttps://www.ansa.it/sito/notizie/cultura/tv/2017/01/25/world-of-winx-tornano-le-fatine_1e4639c2-dfe4-4853-8d06-f24c00ca230a.html (search_snippet): 同期ANSA报道确认本作为Iginio Straffi旗下Rainbow与Rai Fiction合制、Netflix参与的动画；先于11月在美国Netflix上线，意大利Rai Gulp于2017-01-28开播，2月5日起每天两集。制作背景、剧情及地区播出差异均吻合。\n\nhttps://www.netflix.com/it/title/80007778 (page): Netflix官方页面确认创作者为Iginio Straffi，内容为WOW节目中的仙灵组秘密任务；页面展示的第1至10集剧情与TMDB相应集一致，进一步支持版本及顺序相同。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/707759; https://www.themoviedb.org/tv/69919",
-    "verifiedAt": "2026-09-30T01:25:48.001Z"
+    "source": "https://bgm.tv/subject/707759; https://www.themoviedb.org/tv/69919; https://www.themoviedb.org/tv/69919/season/1; https://it.wikipedia.org/wiki/Episodi_di_World_of_Winx_(prima_stagione); https://www.ansa.it/sito/notizie/cultura/tv/2017/01/25/world-of-winx-tornano-le-fatine_1e4639c2-dfe4-4853-8d06-f24c00ca230a.html; https://www.netflix.com/it/title/80007778",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
   },
-  "rules": [],
+  "rules": [
+    {
+      "bangumiType": 0,
+      "end": 13,
+      "episodeStart": 1,
+      "season": 1,
+      "start": 1,
+      "tmdbId": 69919
+    }
+  ],
   "schemaVersion": 1,
   "targets": [
     {

@@ -155,10 +155,10 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6-sol: 作品、制作方、季次、放送起止日期和30个放送日共同支持将该 subject 对应至 TMDB 第2季完整范围。TMDB 将部分放送日拆为两条分集，故其57条记录与 Bangumi 的30话并不直接逐号对应；Bangumi 各话缺少标题和放送日期，暂不填写逐集映射。\n\nhttps://www.themoviedb.org/tv/127633 (api_snapshot): 候选《Mickey Mouse Funhouse》由 Disney Television Animation 和 Disney Junior 制作；第2季的57条分集记录分布在30个放送日期，首日为2022年11月4日，末日为2024年1月26日，与 Bangumi 条目的30话及起止日期吻合。第1季和第3季的日期范围分别在其前后。\n\n备注：Bangumi 各话没有标题或放送日期，无法逐话核实30话分别对应哪一个放送日，以及哪些话应拆分对应两条 TMDB 分集。",
+    "evidence": "gpt-6.1-sol: 作品剧情、制作方、季次、30话总量及放送起止日期相符，可确认对应 TMDB 127633 第2季，并补入被放在特别篇季的《Dino Safari》（S00E03）。Bangumi 所有章节均缺少标题和日期，无法逐话核验拆分关系，因此不填写 rules 或 overrides。\n\nhttps://www.themoviedb.org/tv/127633 (api_snapshot): 搜索原名后确认 TMDB 127633 为《Mickey Mouse Funhouse》，制作公司包括 Disney Television Animation；第2季首播日期为2022年11月4日，第3季始于2024年2月23日。\n\nhttps://www.detpress.com/storage/uploads/04/F5/04F57593-8493-F3E2-7556-2D7ACCAE0C93/press-release-9-1279730.pdf (page): Disney 官方第2季资料确认2022年11月4日开播，制作方为 Disney Television Animation，执行制片人为 Phil Weinstein；会说话的魔法屋 Funny 带米奇等人冒险的剧情与 subject 一致，通常每话包含两个11分钟故事。\n\nhttps://www.themoviedb.org/tv/127633/season/2 (api_snapshot): 已读取第2季全部集表，共57条、1页，日期范围为2022年11月4日至2024年1月26日，多数双故事拆为两集；其中没有《Dino Safari》。\n\nhttps://www.themoviedb.org/tv/127633/season/0 (api_snapshot): 第0季第3集为《Dino Safari》，日期2023年8月11日，剧情为米奇等人照看恐龙蛋并找回孵化后走散的小恐龙。\n\nhttps://www.disneyplus.com/en-gb/browse/entity-5d98f826-b31c-4661-bd65-90e95e630bdd (search_snippet): Disney+ 官方集表将《Dino Safari》列为第2季第16话，确认它属于本 subject 的季内容，应补入旧映射遗漏的 TMDB S00E03。\n\nhttps://en.wikipedia.org/wiki/List_of_Mickey_Mouse_Funhouse_episodes (page): 分集表列第2季共30话，起止日期与 Bangumi 一致；《Dino Safari》为2023年8月11日播出的第16话。《King Ludwig's Day Off》与《No Horsing Around》为同话，日期均列2023年7月28日，提示不能直接按 TMDB 不同放送日期数量推定 Bangumi 话数。\n\n备注：Bangumi 第1至30话缺少标题和放送日期；官方第16话编号不能单独证明 Bangumi sort=16 就是《Dino Safari》。；TMDB 部分日期与外部分集表不同，例如 S02E29 标为2023年6月28日，而外部分集表将其与 S02E30 合列2023年7月28日；后续逐集映射需补齐 Bangumi 章节信息并核对日期。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/709273; https://www.themoviedb.org/tv/127633",
-    "verifiedAt": "2026-10-07T01:41:14.710Z"
+    "source": "https://bgm.tv/subject/709273; https://www.themoviedb.org/tv/127633; https://www.detpress.com/storage/uploads/04/F5/04F57593-8493-F3E2-7556-2D7ACCAE0C93/press-release-9-1279730.pdf; https://www.themoviedb.org/tv/127633/season/2; https://www.themoviedb.org/tv/127633/season/0; https://www.disneyplus.com/en-gb/browse/entity-5d98f826-b31c-4661-bd65-90e95e630bdd; https://en.wikipedia.org/wiki/List_of_Mickey_Mouse_Funhouse_episodes",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
   },
   "rules": [],
   "schemaVersion": 1,
@@ -166,6 +166,12 @@
     {
       "id": 127633,
       "season": 2,
+      "type": "tv"
+    },
+    {
+      "episode": 3,
+      "id": 127633,
+      "season": 0,
       "type": "tv"
     }
   ]

@@ -15,15 +15,15 @@
   "locked": false,
   "overrides": [],
   "provenance": {
-    "evidence": "gpt-6.1-sol: 已确认本篇对应TMDB 46195第5季第15集：标题、2026年12月31日放送日期、火怜山中修行的剧情及制作背景一致。该季混有2024年的其他篇章，因此只声明第15集，并仅映射标题与日期均已核实的Bangumi第1话。\n\nhttps://www.monogatari-series.com/oms/onair/ (page): 官方放送页确认《業物語 かれんオウガ》于2026年12月31日21时在TOKYO MX等四台放送，22时起配信；未公布输入所列的后续每周12话排期。\n\nhttps://www.monogatari-series.com/oms/episode/ (page): 官方剧情为火怜受空手道师傅之命前往逢我三山修行，与输入及TMDB第5季第15集简介一致；脚本石川瑛绘、演出宫本幸裕等人员亦与输入吻合。\n\nhttps://www.monogatari-series.com/oms/staffcast/ (page): 官方确认原作为西尾维新《业物语》，总导演新房昭之、导演吉泽翠、动画制作SHAFT，火怜由喜多村英梨配音。\n\nhttps://www.themoviedb.org/tv/46195 (api_snapshot): 已读取TMDB作品46195详情，其第5季为《物语系列 外传季&怪物季》，制作公司包含SHAFT、讲谈社和Aniplex，主创包含吉泽翠与西尾维新。\n\nhttps://www.themoviedb.org/tv/46195/season/5 (api_snapshot): 已读取完整第5季集表，共15集、仅1页。第1至14集属于2024年内容；第15集明确题为《業物語 かれんオウガ》，日期2026年12月31日，剧情与本subject一致。\n\nhttps://bgm.tv/subject/567936 (page): Bangumi页面的标题、首播日期、剧情与制作人员对应官方新篇，但话数仍标为“*”，无法据此确认其章节列表中的12话规划。\n\n备注：输入第2至12话均无标题，其2027年每周放送日期尚无官方依据，也没有对应的TMDB集目，暂不映射。；本篇尚未放送；若后续公布拆集版本或新增章节，需要重新核对范围。\n\n",
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 46195 第5季第15至16集。两话的标题、放送日期、剧情及制作背景均吻合；现有集表已明确拆成两话，应将旧映射从仅第15集扩展至第16集。该季包含其他篇章，不能映射整季。\n\nhttps://www.themoviedb.org/tv/46195 (api_snapshot): 已读取 TMDB 46195 详情：第5季为《物语系列 外传季&怪物季》，制作公司包含 SHAFT、讲谈社、Aniplex，主创包含吉泽翠与西尾维新。\n\nhttps://www.themoviedb.org/tv/46195/season/5 (api_snapshot): 已读取第5季完整集表，共17集、1页。第15、16集分别为《業物語 かれんオウガ 其ノ壹》《業物語 かれんオウガ 其ノ貮》，日期均为2026年12月31日，各24分钟，剧情逐集对应官方两话。第1至14集为2024年篇章，第17集为《宵物語 まよいスネイル》，均不属于本 subject。\n\nhttps://www.monogatari-series.com/oms/onair/ (page): 官方放送页确认本篇于2026年12月31日21时在 TOKYO MX、BS11 等四台放送，22时起配信，与 Bangumi 两话的日期一致。\n\nhttps://www.monogatari-series.com/oms/episode/ (page): 官方第1话题为《かれんオウガ 其ノ壹》，剧情为火怜受命前往逢我三山修行并遇见金发少女，与 TMDB 第15集一致。\n\nhttps://www.monogatari-series.com/oms/episode/?id=02 (page): 官方第2话题为《かれんオウガ 其ノ貮》，剧情为忍野忍救下即将从千针岳坠落的火怜，之后火怜抵达最后一座山，与 TMDB 第16集一致。\n\nhttps://www.monogatari-series.com/oms/staffcast/ (page): 官方确认原作为西尾维新《业物语》，总导演新房昭之、导演吉泽翠、动画制作 SHAFT，火怜由喜多村英梨配音，与输入版本相符。\n\nhttps://bgm.tv/subject/567936 (page): Bangumi 当前页面确认本 subject 为2026年12月31日开始放送的两话 TV 动画，剧情及制作人员与官方本篇一致。",
     "method": "codex",
-    "source": "https://bgm.tv/subject/567936; https://www.monogatari-series.com/oms/onair/; https://www.monogatari-series.com/oms/episode/; https://www.monogatari-series.com/oms/staffcast/; https://www.themoviedb.org/tv/46195; https://www.themoviedb.org/tv/46195/season/5",
-    "verifiedAt": "2027-01-01T03:22:30.470Z"
+    "source": "https://bgm.tv/subject/567936; https://www.themoviedb.org/tv/46195; https://www.themoviedb.org/tv/46195/season/5; https://www.monogatari-series.com/oms/onair/; https://www.monogatari-series.com/oms/episode/; https://www.monogatari-series.com/oms/episode/?id=02; https://www.monogatari-series.com/oms/staffcast/",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
   },
   "rules": [
     {
       "bangumiType": 0,
-      "end": 1,
+      "end": 2,
       "episodeStart": 15,
       "season": 5,
       "start": 1,
@@ -34,6 +34,7 @@
   "targets": [
     {
       "episode": 15,
+      "episodeEnd": 16,
       "id": 46195,
       "season": 5,
       "type": "tv"

@@ -8,29 +8,29 @@
     }
   ],
   "locked": false,
-  "overrides": [],
-  "provenance": {
-    "evidence": "脚本按放送日期识别作品：以「Zトン人外アニメーション A Beautiful Greed Nulu Nulu」搜索得到 1 个 TV、1 个电影候选；tv/304651「Zトン人外アニメーション A Beautiful Greed Nulu Nulu」第 1 季整季与 1 个本篇章节逐一对应，1 对日期全部在 ±1 天内；其他候选没有吻合的集序列。",
-    "method": "deterministic",
-    "source": "https://bgm.tv/subject/214755; https://www.themoviedb.org/tv/304651",
-    "verifiedAt": "2026-09-18T11:24:20.473Z"
-  },
-  "rules": [
+  "overrides": [
     {
-      "bangumiType": 0,
-      "end": 1,
-      "episodeStart": 1,
-      "season": 1,
-      "start": 1,
-      "tmdbId": 304651
+      "bangumiEpisodeId": 763826,
+      "targets": [
+        {
+          "id": 1160605,
+          "type": "movie"
+        }
+      ]
     }
   ],
+  "provenance": {
+    "evidence": "gpt-6.1-sol: 确认对应 TMDB 电影 1160605。完整标题、发行日期、制作方、DVD／单集 OVA 形式及角色相互吻合，指向同一部原作改编动画。Bangumi 唯一本篇对应该电影整体，以章节 override 映射；旧 TV 304651 当前返回 404。\n\nhttps://www.themoviedb.org/movie/1160605 (api_snapshot): TMDB 电影 1160605 的日文原名完全一致，发行日期为 2017-05-06，制作公司为 Studio Zealot；英文别名为 Zton Jingai Animation: A Beautiful Greed Nulu Nulu。\n\nhttps://www.suruga-ya.jp/product/detail/186058595 (page): 骏河屋将该作品列为 Studio Zealot 的同人动画 DVD，发行日期为 2017-05-06，商品型号为 ZTN-001，与输入的制作方、媒介和日期一致。\n\nhttps://studiozealot.blog.2nt.com/ (search_snippet): Studio Zealot 官方博客的搜索摘要确认该完整标题是动画 DVD，并明确区分动画 DVD 与原作同人志《A Beautiful Greed Zトン人外総集編》。\n\nhttps://en.namikoi.com/anime/14023 (search_snippet): Namikoi 将其记为 2017-05-06 发行的单集 OVA、改编自 Z-ton 同人漫画；角色 Fumi、Folg、Kuku、Otoko 与 TMDB 电影配音角色吻合。\n\nhttps://www.themoviedb.org/tv/304651 (api_snapshot): 旧映射 TV 304651 的详情接口返回 HTTP 404，无法继续作为有效 TV 季映射使用。\n\nhttps://bgm.tv/subject/214755 (page): 当前 Bangumi 页面显示未查询到指定条目，因此本次以用户提供的归档快照核对其单集章节。\n\n备注：TMDB 电影简介为空、片长记为 0，不能据此核验时长；当前 Bangumi 页面不可用，章节信息依据用户提供的归档快照。",
+    "method": "codex",
+    "source": "https://bgm.tv/subject/214755; https://www.themoviedb.org/movie/1160605; https://www.suruga-ya.jp/product/detail/186058595; https://studiozealot.blog.2nt.com/; https://en.namikoi.com/anime/14023; https://www.themoviedb.org/tv/304651",
+    "verifiedAt": "2027-01-02T05:00:28.593Z"
+  },
+  "rules": [],
   "schemaVersion": 1,
   "targets": [
     {
-      "id": 304651,
-      "season": 1,
-      "type": "tv"
+      "id": 1160605,
+      "type": "movie"
     }
   ]
 }
